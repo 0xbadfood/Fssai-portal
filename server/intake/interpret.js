@@ -5,8 +5,9 @@
 //   2. CLM                only when it is confident (config clm.threshold)
 //   3. the model          config/llm-provider.json, OpenAI gpt-6-luna (signed-in users only; results cached in intake_answer_cache)
 //   4. clarifying taps    the user picks, with the best guesses first
-// Spark (the silent reviewer) classifies every interpreted answer in the background; its answer is only logged.
+// Claude Haiku (the silent reviewer) classifies every interpreted answer in the background; its answer is only logged.
 import { createHash } from 'node:crypto'
+import Anthropic from '@anthropic-ai/sdk'
 import { readFileSync } from 'node:fs'
 import path from 'node:path'
 import { ensureSchema, pool, repoRoot } from '../db.js'
@@ -223,30 +224,43 @@ export async function interpret(q, facts, rawText, { allowModel = true, ref = {}
 
 // ---------- silent reviewer ----------
 
-// Spark serves one request at a time; answers that arrive while it is busy are not reviewed.
-let reviewing = false
+// Claude Haiku (config/intake/intake.json "silentReviewer", key from ANTHROPIC_API_KEY) reads every interpreted
+// answer again and only logs what it would have chosen; it never changes the answer. At most a few run at once;
+// answers that arrive while they are busy are not reviewed.
+let anthropic = null
+let reviewing = 0
 function silentReview(q, view, text, ref) {
   const R = CONFIG.silentReviewer
-  if (!R?.url || reviewing) return
-  reviewing = true
+  if (!R?.model || !process.env.ANTHROPIC_API_KEY || reviewing >= (R.maxConcurrent || 4)) return
+  anthropic ??= new Anthropic({ timeout: R.timeoutMs || 30000, maxRetries: 1 })
+  reviewing++
   const t0 = Date.now()
   const ids = view.options.map((o) => o.id)
-  fetch(`${R.url}/chat/completions`, {
-    method: 'POST',
-    headers: { 'content-type': 'application/json' },
-    body: JSON.stringify({
-      model: R.model, temperature: 0, max_tokens: 200,
+  anthropic.messages
+    .create({
+      model: R.model,
+      max_tokens: R.maxTokens || 1024, // Haiku 5.5 thinks by default; thinking counts toward max_tokens
+      output_config: {
+        effort: R.effort || 'low',
+        format: {
+          type: 'json_schema',
+          schema: {
+            type: 'object',
+            properties: { choice: { type: 'array', items: { type: 'string', enum: ids } }, confidence: { type: 'string', enum: ['high', 'medium', 'low'] } },
+            required: ['choice', 'confidence'],
+            additionalProperties: false,
+          },
+        },
+      },
       messages: [{ role: 'user', content: classifyPrompt(view, text) }],
-      response_format: { type: 'json_schema', json_schema: { name: 'reply', schema: { type: 'object', properties: { choice: { type: 'array', items: { type: 'string', enum: ids } }, confidence: { type: 'string', enum: ['high', 'medium', 'low'] } }, required: ['choice', 'confidence'] } } },
-      chat_template_kwargs: { enable_thinking: false },
-    }),
-    signal: AbortSignal.timeout(R.timeoutMs),
-  })
-    .then((r) => (r.ok ? r.json() : Promise.reject(new Error(`HTTP ${r.status}`))))
-    .then((d) => {
-      const c = JSON.parse(d.choices?.[0]?.message?.content || '{}')
+    })
+    .then((m) => {
+      if (m.stop_reason === 'refusal') throw new Error(`refusal${m.stop_details?.category ? ` (${m.stop_details.category})` : ''}`)
+      if (m.stop_reason === 'max_tokens') throw new Error('hit max_tokens')
+      const c = JSON.parse(m.content.find((b) => b.type === 'text')?.text || '{}')
       logEvent({ ...ref, kind: 'silent-review', step: q.id, text, detail: { model: R.model, choice: (c.choice || []).filter((x) => ids.includes(x)), confidence: c.confidence ?? null, ms: Date.now() - t0 } })
     })
-    .catch((e) => logEvent({ ...ref, kind: 'error', step: q.id, detail: { where: 'silent-review', message: e.message } }))
-    .finally(() => { reviewing = false })
+    .catch((e) => logEvent({ ...ref, kind: 'error', step: q.id, detail: { where: 'silent-review', message: e instanceof Anthropic.APIError ? `API ${e.status}: ${e.message}` : e.message } }))
+    .finally(() => { reviewing-- })
 }
+
