@@ -111,7 +111,7 @@ class _PremisesScreenState extends State<PremisesScreen> {
           return PageList(
             onRefresh: store.loadCurrent,
             children: spaced([
-              const PageHeader(emoji: '📍', title: 'Premises', subtitle: 'Every place where you make, store, serve or sell food needs its own FSSAI registration or licence.'),
+              const PageHeader(emoji: '📍', title: 'Premises', subtitle: 'Every place where you make, store, serve or sell food needs its own FSSAI registration or license.'),
               if (place == null)
                 AppCard(
                   padding: const EdgeInsets.all(24),

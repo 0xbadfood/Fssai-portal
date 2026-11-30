@@ -53,7 +53,7 @@ changes). That was the "document disappears after the AI check" bug.
 ## Status (2026-09-29)
 
 Done and tested on the emulator against the local instance:
-- welcome screen and licence check;
+- welcome screen and license check;
 - sign-up (the welcome chat's answers carry into the new application);
 - My Application's photos step, a photo upload through the AI check, the result staying on the card;
 - the fixes from the user's phone: sheet overflow, "Apply" tab label, text scale capped at 1.2.

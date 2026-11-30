@@ -7,7 +7,7 @@ Products and batches: _________________________
 Expected shipment/arrival: ____________________
 Customs broker/contact: _______________________
 
-[ ] Review importer credentials and the applicable licence/IEC position.
+[ ] Review importer credentials and the applicable license/IEC position.
 [ ] Obtain the complete formulation and component information.
 [ ] Establish product classification and ingredient/additive questions.
 [ ] Resolve any applicable prior approval or specialised category issue.

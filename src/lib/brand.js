@@ -1,5 +1,5 @@
 // Brand identity (myfoodlicense.com, 2026-09-27). Brand text is referenced from here; the logo's domain badge
-// comes from BRAND_TLD. The brand is spelled like the domain (License); product copy keeps Indian "licence".
+// comes from BRAND_TLD. Product copy spells it "license", as used in India (changed from "licence" 2026-12-01).
 export const BRAND_NAME = 'MyFoodLicense'
 export const BRAND_DOMAIN = 'myfoodlicense.com'
 export const BRAND_TLD = '.com'

@@ -5,7 +5,7 @@ import { applicationStage, groupByBusiness, newApplication, useApplications } fr
 import { selectApplication, useSelectedApplicationId } from '../../lib/selectedApplication.js'
 import { Card, Loading, PageHeader } from '../../components/dashboard/ui.jsx'
 
-/** Every premises, by business (as in My applications): each place has its own application, licence and fee. */
+/** Every premises, by business (as in My applications): each place has its own application, license and fee. */
 export default function PremisesPage() {
   const navigate = useNavigate()
   const { list, error } = useApplications()
@@ -33,7 +33,7 @@ export default function PremisesPage() {
 
   return (
     <div className="mx-auto max-w-5xl space-y-8">
-      <PageHeader emoji="📍" title="Premises" subtitle="Every place where you make, store, serve or sell food needs its own FSSAI registration or licence." />
+      <PageHeader emoji="📍" title="Premises" subtitle="Every place where you make, store, serve or sell food needs its own FSSAI registration or license." />
 
       {(error || failed) && <p className="rounded-2xl bg-red-50 px-4 py-3 text-sm font-medium text-red-700">{error || failed}</p>}
 

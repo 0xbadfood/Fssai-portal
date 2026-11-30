@@ -25,7 +25,7 @@ export const organization = () => ({
   logo: { '@type': 'ImageObject', url: abs('/logo-512.png'), width: 512, height: 512 },
   description: 'Independent FSSAI compliance consultancy: food business registration and licensing, label and claims review, product classification, imports and authority matters. Not affiliated with FSSAI.',
   areaServed: { '@type': 'Country', name: 'India' },
-  knowsAbout: ['FSSAI registration', 'FSSAI licence', 'FoSCoS', 'Food labelling regulations', 'Nutraceutical regulations', 'Food import clearance'],
+  knowsAbout: ['FSSAI registration', 'FSSAI license', 'FoSCoS', 'Food labelling regulations', 'Nutraceutical regulations', 'Food import clearance'],
 })
 
 const breadcrumbs = (items) => ({
@@ -41,8 +41,8 @@ const faqPage = (path, faqs) => ({
 
 export function homeMeta(faqs) {
   return {
-    title: `FSSAI Registration & Food Licence Online | ${BRAND_NAME}`,
-    description: 'Get your FSSAI registration, State or Central food licence with expert help. Find the right licence in a few taps, upload two photos, and we prepare and file it with you on FoSCoS.',
+    title: `FSSAI Registration & Food License Online | ${BRAND_NAME}`,
+    description: 'Get your FSSAI registration, State or Central food license with expert help. Find the right license in a few taps, upload two photos, and we prepare and file it with you on FoSCoS.',
     path: '/',
     jsonLd: [
       organization(),
@@ -54,8 +54,8 @@ export function homeMeta(faqs) {
 
 export function servicesMeta() {
   return {
-    title: `FSSAI Consultant Services: Licences, Labels, Claims & Imports | ${BRAND_NAME}`,
-    description: 'Fixed-fee FSSAI expert services: licence filing and modification, label and artwork review, claims, nutraceutical classification, import clearance, notices and inspections.',
+    title: `FSSAI Consultant Services: Licenses, Labels, Claims & Imports | ${BRAND_NAME}`,
+    description: 'Fixed-fee FSSAI expert services: license filing and modification, label and artwork review, claims, nutraceutical classification, import clearance, notices and inspections.',
     path: '/services',
     jsonLd: [breadcrumbs([['Home', '/'], ['Expert services', '/services']])],
   }
@@ -138,7 +138,7 @@ export function expertMeta(x) {
 
 export function blogIndexMeta(count) {
   return {
-    title: `FSSAI Guides: Licences, Labelling, Claims & Imports | ${BRAND_NAME}`,
+    title: `FSSAI Guides: Licenses, Labelling, Claims & Imports | ${BRAND_NAME}`,
     description: `${count} practical guides to FSSAI registration and licensing, food labels, claims, nutraceuticals, imports and inspections in India, checked against the 2026 rules.`,
     path: '/blog',
     jsonLd: [

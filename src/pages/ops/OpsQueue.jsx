@@ -130,7 +130,7 @@ export default function OpsQueue() {
             <tr>
               <th className="px-4 py-3">Ref</th>
               <th className="px-4 py-3">Business / applicant</th>
-              <th className="px-4 py-3">Licence</th>
+              <th className="px-4 py-3">License</th>
               <th className="px-4 py-3">State</th>
               <th className="px-4 py-3">Docs</th>
               <th className="px-4 py-3">Flags</th>

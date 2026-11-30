@@ -156,7 +156,7 @@ async function insertCopy(from, userId, status) {
 }
 
 /**
- * "Several places" in the intake: every premises needs its own registration or licence, so once the intake is
+ * "Several places" in the intake: every premises needs its own registration or license, so once the intake is
  * finished a pending application for the next one is added to My applications (once). Until the customer opens
  * it, it follows this application's answers and business details; answering "just one place" removes it.
  * Only a first application does this; one for another premises doesn't add more.

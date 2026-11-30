@@ -4,7 +4,7 @@ import { ArrowRight, Check, ChevronDown, RotateCcw, Send, Sparkles } from 'lucid
 import { landingSession, saveLandingSession } from '../../lib/landingHandoff.js'
 import { nextPage, visibleOptions } from '../../lib/intakePages.js'
 
-const GREETING = "Namaste! 👋 I'm your FSSAI assistant. Tap a few answers and I'll tell you exactly which licence your food business needs."
+const GREETING = "Namaste! 👋 I'm your FSSAI assistant. Tap a few answers and I'll tell you exactly which license your food business needs."
 const THINK_MS = 650
 
 async function api(action, body = {}) {
@@ -15,7 +15,7 @@ async function api(action, body = {}) {
 }
 
 /**
- * Tap-first licence check on the landing page. The conversation runs on the server (the same graph and rules
+ * Tap-first license check on the landing page. The conversation runs on the server (the same graph and rules
  * as the signed-in intake); this component shows the question it sends and posts back taps or typed text.
  * The session id is kept in the browser and handed to the first application after sign-up.
  */

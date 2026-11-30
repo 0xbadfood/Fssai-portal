@@ -32,12 +32,12 @@ function Payment({ a, onPay }) {
   return (
     <div>
       <p className="text-slate-700">{a.fee != null ? `${rupees(a.fee)}/yr` : '—'}</p>
-      <p className="text-xs text-slate-400">{a.fee != null ? 'Payable after the forms' : 'Licence not worked out yet'}</p>
+      <p className="text-xs text-slate-400">{a.fee != null ? 'Payable after the forms' : 'License not worked out yet'}</p>
     </div>
   )
 }
 
-/** "My applications": one table per business, one row per premises (each place needs its own registration or licence). */
+/** "My applications": one table per business, one row per premises (each place needs its own registration or license). */
 export default function ApplicationsPage() {
   const navigate = useNavigate()
   const { list, error } = useApplications()
@@ -71,7 +71,7 @@ export default function ApplicationsPage() {
 
   return (
     <div className="mx-auto max-w-5xl space-y-6">
-      <PageHeader emoji="🗂️" title="My applications" subtitle="Your businesses and their premises. Every shop, kitchen, unit or warehouse needs its own FSSAI registration or licence.">
+      <PageHeader emoji="🗂️" title="My applications" subtitle="Your businesses and their premises. Every shop, kitchen, unit or warehouse needs its own FSSAI registration or license.">
         <button
           onClick={() => create(null, 'new')}
           disabled={!!busy}
@@ -116,7 +116,7 @@ export default function ApplicationsPage() {
                 <thead className="bg-slate-50 text-xs font-bold uppercase tracking-wide text-slate-400">
                   <tr>
                     <th className="px-5 py-2.5 sm:px-6">Premises</th>
-                    <th className="hidden px-3 py-2.5 md:table-cell">Licence</th>
+                    <th className="hidden px-3 py-2.5 md:table-cell">License</th>
                     <th className="hidden px-3 py-2.5 sm:table-cell">Payment</th>
                     <th className="px-3 py-2.5">Status</th>
                     <th className="px-5 py-2.5 sm:px-6" />

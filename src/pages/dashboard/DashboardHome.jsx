@@ -13,7 +13,7 @@ const JOURNEY = [
   { title: 'Filing call', text: 'Our team calls you for the FoSCoS OTP.' },
   { title: 'Filed on FoSCoS', text: 'You get the 17-digit FSSAI application number.' },
   { title: 'FSSAI review', text: 'Scrutiny, and an inspection where applicable.' },
-  { title: 'Licence granted', text: 'Valid permanently under the 2026 rules; no renewals.' },
+  { title: 'License granted', text: 'Valid permanently under the 2026 rules; no renewals.' },
 ]
 
 // Case stages (set by the operations team) -> how far along JOURNEY an application is (index of the current stage).
@@ -45,7 +45,7 @@ export default function DashboardHome() {
       .filter((a) => a.case?.status !== 'granted')
       .map((a) => ({
         key: `app:${a.id}`,
-        kind: 'Licence application',
+        kind: 'License application',
         title: name(a),
         detail: [a.licence, a.payment && `paid ${rupees(a.payment.amount)}`, a.case?.arn && `ARN ${a.case.arn}`].filter(Boolean).join(' · '),
         status: a.case?.label || 'Received',
@@ -77,8 +77,8 @@ export default function DashboardHome() {
             : submitted.length === 1
               ? 'Your application is with our team 🎉'
               : list.length
-                ? "Let's finish your licence application"
-                : "Let's find the licence you need"}
+                ? "Let's finish your license application"
+                : "Let's find the license you need"}
         </h1>
         <p className="relative mt-2 max-w-2xl text-lg text-white/90">
           {submitted.length > 0 && <>We'll call you on <b>{session?.phone}</b> to file {submitted.length > 1 ? 'each one' : 'it'} on FoSCoS. </>}
@@ -108,7 +108,7 @@ export default function DashboardHome() {
           emoji="🏛️"
           label="Applications"
           value={list.length ? `${list.length} ${list.length === 1 ? 'application' : 'applications'}` : 'None yet'}
-          note={list.length ? [submitted.length && `${submitted.length} submitted`, open.length && `${open.length} in progress`].filter(Boolean).join(' · ') : 'A few taps to find your licence'}
+          note={list.length ? [submitted.length && `${submitted.length} submitted`, open.length && `${open.length} in progress`].filter(Boolean).join(' · ') : 'A few taps to find your license'}
         />
         <Tile
           to="/dashboard/payments"

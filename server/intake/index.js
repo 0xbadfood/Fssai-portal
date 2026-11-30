@@ -52,7 +52,7 @@ export function summaryFor(facts) {
 }
 
 /**
- * The result once every question is answered (null before). Licence and fee come from fixed rules in the graph,
+ * The result once every question is answered (null before). License and fee come from fixed rules in the graph,
  * never from a model. `provisional` is true while any rule behind it is not yet signed off by the expert.
  */
 export function resultFor(facts) {

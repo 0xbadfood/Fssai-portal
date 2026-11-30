@@ -128,7 +128,7 @@ class _CatalogueScreenState extends State<CatalogueScreen> {
             child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
               Tag('EXPERT SERVICES', bg: Colors.white.withValues(alpha: 0.1), fg: C.violet200, icon: LucideIcons.userCheck, border: Colors.white.withValues(alpha: 0.15)),
               const SizedBox(height: 16),
-              Text('Food regulatory expertise, from licence to launch', style: t(30, w: w8, c: Colors.white, h: 1.15, ls: -0.6)),
+              Text('Food regulatory expertise, from license to launch', style: t(30, w: w8, c: Colors.white, h: 1.15, ls: -0.6)),
               const SizedBox(height: 12),
               Text(
                 'Licensing, product classification, formulation, labels, claims, imports and the authority’s notices, handled by an expert who has done it for two decades.',
@@ -511,7 +511,7 @@ class _ServiceDetailScreenState extends State<ServiceDetailScreen> {
                           controller: brief,
                           maxLines: 3,
                           maxLength: 2000,
-                          hint: quote ? 'e.g. 12 outlets in 3 states; we want to plan the licences before opening.' : 'e.g. product name, number of SKUs, deadline.',
+                          hint: quote ? 'e.g. 12 outlets in 3 states; we want to plan the licenses before opening.' : 'e.g. product name, number of SKUs, deadline.',
                         ),
                         if (buyError.isNotEmpty) ...[const SizedBox(height: 12), Notice(buyError)],
                         const SizedBox(height: 14),

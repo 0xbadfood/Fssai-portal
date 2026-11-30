@@ -9,14 +9,14 @@ import 'steps.dart';
 const applySteps = [
   ('photos', 'Photos', C.pink500),
   ('intake', 'Your business', C.violet500),
-  ('summary', 'Your licence', C.fuchsia500),
+  ('summary', 'Your license', C.fuchsia500),
   ('details', 'Details', C.orange500),
   ('documents', 'Documents', C.amber500),
   ('forms', 'Forms', C.emerald500),
   ('ready', 'Done', C.sky500),
 ];
 
-/// My Application: photo-first, then the tap-first intake, the licence, details, documents, the filled form and
+/// My Application: photo-first, then the tap-first intake, the license, details, documents, the filled form and
 /// submission. The server works out everything (app.plan, app.intake); this screen only shows it.
 class ApplyScreen extends StatefulWidget {
   const ApplyScreen({super.key});
@@ -112,7 +112,7 @@ class _ApplyScreenState extends State<ApplyScreen> {
                   Text('AI-powered FSSAI assistant', style: t(13, w: w6, c: Colors.white.withValues(alpha: 0.9))),
                 ]),
                 const SizedBox(height: 6),
-                Text(notReady ? 'Get your food licence — just tap and go' : 'Your application is ready 🎉', style: t(24, w: w8, c: Colors.white, h: 1.2)),
+                Text(notReady ? 'Get your food license — just tap and go' : 'Your application is ready 🎉', style: t(24, w: w8, c: Colors.white, h: 1.2)),
                 const SizedBox(height: 16),
                 SingleChildScrollView(
                   scrollDirection: Axis.horizontal,

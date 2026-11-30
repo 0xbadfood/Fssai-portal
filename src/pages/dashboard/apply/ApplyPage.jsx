@@ -13,7 +13,7 @@ import ReadyStep from './ReadyStep.jsx'
 const STEPS = [
   { id: 'photos', label: 'Photos', tone: 'bg-pink-500' },
   { id: 'intake', label: 'Your business', tone: 'bg-violet-500' },
-  { id: 'summary', label: 'Your licence', tone: 'bg-fuchsia-500' },
+  { id: 'summary', label: 'Your license', tone: 'bg-fuchsia-500' },
   { id: 'details', label: 'Details', tone: 'bg-orange-500' },
   { id: 'documents', label: 'Documents', tone: 'bg-amber-500' },
   { id: 'forms', label: 'Forms', tone: 'bg-emerald-500' },
@@ -67,7 +67,7 @@ export default function ApplyPage() {
           <Sparkles size={16} /> AI-powered FSSAI assistant
         </p>
         <h1 className="mt-2 text-2xl font-extrabold leading-tight sm:text-3xl">
-          {app.status === 'ready' ? 'Your application is ready 🎉' : 'Get your food licence — just tap and go'}
+          {app.status === 'ready' ? 'Your application is ready 🎉' : 'Get your food license — just tap and go'}
         </h1>
         <div className="mt-5 flex flex-wrap gap-2">
           {STEPS.map((s, i) => {

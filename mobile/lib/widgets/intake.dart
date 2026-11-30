@@ -6,7 +6,7 @@ import '../theme.dart';
 import 'ui.dart';
 
 // The intake question as the server sends it (app.intake.question / the welcome chat's question): options, pages,
-// state lists, typing. Shared by My Application and the welcome screen's licence check.
+// state lists, typing. Shared by My Application and the welcome screen's license check.
 
 // Long option lists arrive with a page per option (none = 1) and a "More" label per further page. Pages open
 // cumulatively; "Not sure" (exclusive) comes with the last page; the best guesses after an unclear typed answer

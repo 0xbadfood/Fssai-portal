@@ -9,15 +9,15 @@ import '../theme.dart';
 import '../widgets/ui.dart';
 
 const _faqs = [
-  ('How do I find out which licence I need?',
-      'Open My Application and tap a few answers about your business. It takes about a minute and tells you whether you need Basic Registration, a State Licence or a Central Licence.'),
+  ('How do I find out which license I need?',
+      'Open My Application and tap a few answers about your business. It takes about a minute and tells you whether you need Basic Registration, a State License or a Central License.'),
   ('Who files my application on the government portal?',
       'We do, with you. Once your application is ready, our team calls you: FoSCoS sends you an OTP, and the government fee is paid in your name.'),
-  ('How long does approval take?', 'Once filed with complete documents, most applications are decided in about 15–30 days. It varies by state and licence type.'),
-  ('Do I need to renew my licence?',
-      'No. Under the 2026 framework, registrations and licences stay valid unless they are suspended, cancelled or surrendered. You only apply for a modification if your business details change.'),
+  ('How long does approval take?', 'Once filed with complete documents, most applications are decided in about 15–30 days. It varies by state and license type.'),
+  ('Do I need to renew my license?',
+      'No. Under the 2026 framework, registrations and licenses stay valid unless they are suspended, cancelled or surrendered. You only apply for a modification if your business details change.'),
   ('I have more than one place of business.',
-      'Each place needs its own registration or licence (transporters are licensed once). Send us a request under "Another place of business" and we will set them up.'),
+      'Each place needs its own registration or license (transporters are licensed once). Send us a request under "Another place of business" and we will set them up.'),
 ];
 
 const _status = {
@@ -84,7 +84,7 @@ class _SupportScreenState extends State<SupportScreen> {
     return Scaffold(
       appBar: AppBar(title: const Text('Support'), backgroundColor: const Color(0xFFFAF9FF)),
       body: PageList(children: spaced([
-        const PageHeader(emoji: '🛟', title: 'Talk to an expert', subtitle: 'Licences, labels, notices or anything else about FSSAI. Tell us what you need and an expert will get back to you.'),
+        const PageHeader(emoji: '🛟', title: 'Talk to an expert', subtitle: 'Licenses, labels, notices or anything else about FSSAI. Tell us what you need and an expert will get back to you.'),
         AppCard(
           child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
             Text('What is it about?', style: t(16, w: w8, c: C.slate900)),

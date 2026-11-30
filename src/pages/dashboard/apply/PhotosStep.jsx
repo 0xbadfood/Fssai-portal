@@ -4,8 +4,8 @@ import DocumentUploadCard from '../../../components/documents/DocumentUploadCard
 import { DOC_TYPES, isDocOk } from '../../../lib/documents.js'
 import { BigButton } from './ApplyPage.jsx'
 
-// Every licence needs the photo ID, so it is the one photo asked for up front. A bill is optional here: it only
-// lets us read the premises address. Whether address proof is required depends on the licence, so the
+// Every license needs the photo ID, so it is the one photo asked for up front. A bill is optional here: it only
+// lets us read the premises address. Whether address proof is required depends on the license, so the
 // Documents step asks for it when it is.
 const READ_LABELS = { applicant_name: 'Name', premises_address: 'Address', city: 'City', pincode: 'PIN code', state: 'State' }
 
@@ -22,7 +22,7 @@ export default function PhotosStep({ flow, r, docs, putDoc, go }) {
         </p>
       </div>
 
-      <DocumentUploadCard docTypeId="identity" label="Your photo ID" tag="Aadhaar, PAN, Voter ID, Passport or Driving Licence" doc={docs.identity} onSave={putDoc} />
+      <DocumentUploadCard docTypeId="identity" label="Your photo ID" tag="Aadhaar, PAN, Voter ID, Passport or Driving License" doc={docs.identity} onSave={putDoc} />
 
       <div className="space-y-2">
         <p className="text-base text-slate-500">

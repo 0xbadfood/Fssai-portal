@@ -1,6 +1,6 @@
 // Topics for "Talk to an expert" requests. Shared by the Support page and the server's validation.
 export const SUPPORT_TOPICS = [
-  { id: 'application', emoji: '📝', label: 'My licence application' },
+  { id: 'application', emoji: '📝', label: 'My license application' },
   { id: 'label', emoji: '🎨', label: 'Label & artwork review' },
   { id: 'problem', emoji: '🛟', label: 'A problem with FSSAI', example: 'Rejection, query, notice, suspension' },
   { id: 'compliance', emoji: '🛡️', label: 'Compliance & food safety' },

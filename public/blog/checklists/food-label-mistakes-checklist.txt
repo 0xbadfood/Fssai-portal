@@ -4,7 +4,7 @@ Preparation worksheet | reviewed 2 October 2026
 [ ] Check identity and ingredient source data.
 [ ] Review compound ingredients and additives.
 [ ] Reconcile allergens and nutrition.
-[ ] Verify symbols and licence information.
+[ ] Verify symbols and license information.
 [ ] Assess dates and commercial declarations.
 [ ] Keep a final actual-size approval record.
 

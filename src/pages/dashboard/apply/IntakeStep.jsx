@@ -58,7 +58,7 @@ export default function IntakeStep({ app, flow }) {
       <Bubble>
         {app.transcript.length === 0 ? (
           <>
-            Namaste {firstName}! 👋 I'll work out exactly which FSSAI licence you need. <b>Just tap your answers</b> — it takes about a minute.
+            Namaste {firstName}! 👋 I'll work out exactly which FSSAI license you need. <b>Just tap your answers</b> — it takes about a minute.
           </>
         ) : (
           <>Great, let's keep going!</>

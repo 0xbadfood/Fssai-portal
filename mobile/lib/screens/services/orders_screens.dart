@@ -65,7 +65,7 @@ class _MyServicesScreenState extends State<MyServicesScreen> {
               const SizedBox(height: 10),
               Text('No expert services yet', style: t(18, w: w8, c: C.slate900)),
               const SizedBox(height: 4),
-              Text('Licences, labels, formulations, claims, notices and more: 127 services from a food regulatory expert.', textAlign: TextAlign.center, style: t(14.5, c: C.slate500, h: 1.4)),
+              Text('Licenses, labels, formulations, claims, notices and more: 127 services from a food regulatory expert.', textAlign: TextAlign.center, style: t(14.5, c: C.slate500, h: 1.4)),
               const SizedBox(height: 12),
               TextButton(onPressed: () => context.push('/catalogue'), child: Text('See what our expert can do →', style: t(15, w: w7, c: C.violet600))),
             ]),

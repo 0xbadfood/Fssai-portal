@@ -1,4 +1,4 @@
-// Application / licence status labels used by the dashboard (the licence rules themselves live on the server).
+// Application / license status labels used by the dashboard (the license rules themselves live on the server).
 export const STATUS = {
   DRAFT: 'DRAFT',
   SUBMITTED: 'SUBMITTED',

@@ -1,5 +1,5 @@
 // What an application still needs, worked out on the server from the intake result (graph v2):
-// the licence and fee, the Form A/B details to collect, the documents to upload (and the ones prepared on the
+// the license and fee, the Form A/B details to collect, the documents to upload (and the ones prepared on the
 // filing call), details read from uploaded documents, readiness, and the filled-in form.
 import { readFileSync } from 'node:fs'
 import path from 'node:path'
@@ -184,7 +184,7 @@ function buildForm(facts, info, result, kind, docs, docsByType) {
         ['Activities', row('activity') || '—'],
         ['Food products / categories', v(info.products)],
         ['Operating since', v(info.operating_since)],
-        ['Annual turnover', row('turnover') || 'Not needed for this licence'],
+        ['Annual turnover', row('turnover') || 'Not needed for this license'],
         ['Sells online', facts.sells_online ? 'Yes' : 'No'],
       ],
     },

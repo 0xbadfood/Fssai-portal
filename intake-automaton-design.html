@@ -81,7 +81,7 @@
 <header>
   <p class="kicker">MyFoodLicense · design note</p>
   <h1>The intake <span>automaton</span></h1>
-  <p class="lede">How the portal works out which FSSAI licence a food business needs: a small finite machine of tap questions, a consistency layer that notices when answers disagree, and a layered reader for typed answers that uses the language model as little as possible.</p>
+  <p class="lede">How the portal works out which FSSAI license a food business needs: a small finite machine of tap questions, a consistency layer that notices when answers disagree, and a layered reader for typed answers that uses the language model as little as possible.</p>
   <p class="meta">Written 25 September 2026 · code in <code>src/lib/intakeQuestions.js</code>, <code>src/lib/answerRules.js</code>, <code>server/intakeInterpreter.js</code>, <code>scripts/check-intake.mjs</code></p>
 </header>
 
@@ -108,12 +108,12 @@
 </nav>
 
 <h2 id="why"><small>1 · Rationale</small>Why an automaton, and not just a chatbot</h2>
-<p>The obvious way to build "an AI that tells you which licence you need" is to hand the conversation to a language model. I deliberately didn't, for four reasons.</p>
+<p>The obvious way to build "an AI that tells you which license you need" is to hand the conversation to a language model. I deliberately didn't, for four reasons.</p>
 <ul>
-  <li><b>The answer is the law, not an opinion.</b> The licence type follows fixed rules: turnover thresholds, mandatory Central Licence categories, deemed registration for street vendors. A rule written as code gives the same answer every time and can be explained line by line. A model's answer can drift between runs, and a wrong licence costs the user real money and time.</li>
+  <li><b>The answer is the law, not an opinion.</b> The license type follows fixed rules: turnover thresholds, mandatory Central License categories, deemed registration for street vendors. A rule written as code gives the same answer every time and can be explained line by line. A model's answer can drift between runs, and a wrong license costs the user real money and time.</li>
   <li><b>Our users tap more than they type.</b> A chaat-cart owner or a home baker shouldn't need to write a paragraph. Big tap cards with examples ("Kirana shop, distributor, cold storage…") work for low literacy, small screens and patchy networks.</li>
   <li><b>A finite machine can be tested completely.</b> The set of possible tap journeys is finite (about 17,500), so a script can walk every one of them and prove that each ends in a sensible verdict. You can't do that with a free-form chat.</li>
-  <li><b>The model still has a job, just a narrower one.</b> It only <i>translates</i> free text ("cloud kitchen in Pune, about 80 lakh, we're on Swiggy") into the same facts a tap would produce. It never decides the licence.</li>
+  <li><b>The model still has a job, just a narrower one.</b> It only <i>translates</i> free text ("cloud kitchen in Pune, about 80 lakh, we're on Swiggy") into the same facts a tap would produce. It never decides the license.</li>
 </ul>
 <div class="callout"><b>The one-line philosophy:</b> rules decide, taps are the main road, and the model is an interpreter at the side of the road, used only when needed and remembered once used.</div>
 <p>The same file runs in the browser (for instant taps and the landing-page chat) and on the server (which is the source of truth), so the two can never disagree.</p>
@@ -127,7 +127,7 @@
   <tr><td><code>options(facts)</code></td><td>Which choices make sense <i>given earlier answers</i>?</td><td>A manufacturer is never offered "cart or street stall"</td></tr>
   <tr><td><code>apply(choice)</code></td><td>Which facts does a tap set?</td><td>"A factory" → <code>place: 'premises'</code></td></tr>
 </table>
-<p>The next question is simply <b>the first question that is relevant and not yet answered</b>. When none is left, the licence rules run on the facts and produce the verdict. There's no hard-coded "go to question 5" anywhere; the route emerges from the facts, which is what makes the machine easy to extend.</p>
+<p>The next question is simply <b>the first question that is relevant and not yet answered</b>. When none is left, the license rules run on the facts and produce the verdict. There's no hard-coded "go to question 5" anywhere; the route emerges from the facts, which is what makes the machine easy to extend.</p>
 
 <figure>
 <svg viewBox="0 0 720 560" role="img" aria-label="Flow of intake questions">
@@ -190,9 +190,9 @@
   <tr><td>What kind of selling?</td><td>5</td><td>A kirana shop, a wholesaler, a cold store and a transporter need different premises and documents, so "sell" is split four ways.</td></tr>
   <tr><td>Where do you run it?</td><td>3, 4, 8</td><td>Cart, home, own premises, airport/railway/seaport, or vehicles only. Only offers what fits: no cart for a factory, no home kitchen for an importer, "vehicles only" just for transporters. A seller at home sees "From my home", not "home kitchen".</td></tr>
   <tr><td>Municipal certificate?</td><td>3 · Deemed registration</td><td>Only for carts and stalls. A registered street vendor is deemed registered and needs nothing more.</td></tr>
-  <tr><td>How many places?</td><td>7 · Multiple premises</td><td>Each premise needs its own approval; places in several states trigger the Central Licence for the head office.</td></tr>
+  <tr><td>How many places?</td><td>7 · Multiple premises</td><td>Each premise needs its own approval; places in several states trigger the Central License for the head office.</td></tr>
   <tr><td>Which state(s)?</td><td>2</td><td>One tap for one state, several for multi-state. Needed for the form and for the multi-state rule.</td></tr>
-  <tr><td>Do you sell online?</td><td>4</td><td>Selling on Swiggy is ordinary; <i>running</i> a food marketplace makes a Central Licence mandatory.</td></tr>
+  <tr><td>Do you sell online?</td><td>4</td><td>Selling on Swiggy is ordinary; <i>running</i> a food marketplace makes a Central License mandatory.</td></tr>
   <tr><td>Yearly sales?</td><td>6 · Turnover</td><td>Three bands: up to ₹1.5 crore, ₹1.5–50 crore, above ₹50 crore. Asked last, and only when no mandatory Central rule already applies, so importers and airport outlets never see it.</td></tr>
 </table>
 
@@ -256,18 +256,18 @@
 <h2 id="proof"><small>7 · Approach</small>Checking every path</h2>
 <p><code>node scripts/check-intake.mjs</code> walks every possible tap journey, including every "Just checking" branch, in about 3 seconds. For each finished journey it verifies:</p>
 <ul>
-  <li>it ends in a verdict (a licence, deemed registration, or "not needed");</li>
+  <li>it ends in a verdict (a license, deemed registration, or "not needed");</li>
   <li>no question repeats, except through a legitimate "change" or "back";</li>
   <li>no forbidden combination is reachable: a factory on a cart, a transporter at home, a home kitchen with several places, several states for a single-state business, and a few more;</li>
   <li>no journey ends with an open consistency issue;</li>
-  <li>mandatory Central Licence cases never get anything smaller;</li>
+  <li>mandatory Central License cases never get anything smaller;</li>
   <li>changing any still-relevant answer always leads back into a valid journey.</li>
 </ul>
 <table>
   <tr><th>Verdict</th><th>Journeys</th></tr>
-  <tr><td>Central Licence</td><td>8,838</td></tr>
+  <tr><td>Central License</td><td>8,838</td></tr>
   <tr><td>FSSAI Registration</td><td>3,690</td></tr>
-  <tr><td>State Licence</td><td>3,642</td></tr>
+  <tr><td>State License</td><td>3,642</td></tr>
   <tr><td>Deemed registered (street vendor)</td><td>1,398</td></tr>
   <tr><td>No approval needed</td><td>6</td></tr>
 </table>
@@ -277,7 +277,7 @@
 <h2 id="decisions"><small>8 · Trade-offs</small>Judgement calls worth knowing about</h2>
 <p>A few rules are my reading of the chart plus common sense. They're easy to change, but an FSSAI expert should confirm them.</p>
 <ul>
-  <li><b>Airport, railway and seaport outlets</b> are offered only to businesses that cook or sell to customers, and they always get a Central Licence (chart step 4).</li>
+  <li><b>Airport, railway and seaport outlets</b> are offered only to businesses that cook or sell to customers, and they always get a Central License (chart step 4).</li>
   <li><b>Street carts</b> are offered only for cooking or retail, never for manufacturing, wholesale, storage or import.</li>
   <li><b>A home</b> is never offered to importers, wholesalers, stores or transporters, and always counts as one place.</li>
   <li><b>Sales between ₹12 lakh and ₹1.5 crore</b> are one band: the 2026 rules removed the old ₹12 lakh cut-off.</li>
@@ -291,7 +291,7 @@
 <h3>Correctness and coverage</h3>
 <div class="idea"><b>Expert review of the rule table <span class="tag now">now</span></b><span>Walk an FSSAI consultant through section 8 and the "unlikely" rules. Cheap, and it turns my judgement calls into confirmed rules.</span></div>
 <div class="idea"><b>Kinds of business the chart doesn't cover <span class="tag soon">soon</span></b><span>Exporters and merchant exporters, 100% EOUs, health supplements and other non-specified foods, and capacity thresholds for dairy, meat and oil. Each is an option or a question plus a rule; the checker will show what it breaks.</span></div>
-<div class="idea"><b>One application per premise <span class="tag soon">soon</span></b><span>Make "several places" real: a head-office Central Licence plus one application per unit, each with its own turnover and address.</span></div>
+<div class="idea"><b>One application per premise <span class="tag soon">soon</span></b><span>Make "several places" real: a head-office Central License plus one application per unit, each with its own turnover and address.</span></div>
 <div class="idea"><b>State-specific differences <span class="tag later">later</span></b><span>Some states ask for extra NOCs or documents. A per-state overlay on the document rules would keep the core machine national.</span></div>
 
 <h3>Making the intelligence smarter and cheaper</h3>

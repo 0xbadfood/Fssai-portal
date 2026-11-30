@@ -94,7 +94,7 @@ function Hero({ cat }) {
             <UserCheck size={14} /> Expert services
           </span>
           <h1 className="mt-5 text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl" style={{ textWrap: 'balance' }}>
-            Food regulatory expertise, from licence to launch
+            Food regulatory expertise, from license to launch
           </h1>
           <p className="mt-5 max-w-xl text-lg leading-relaxed text-slate-300">
             Licensing, product classification, formulation, labels, claims, imports and the authority’s notices, handled by an expert who has done it for two decades.

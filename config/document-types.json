@@ -12,7 +12,7 @@
   "types": {
     "identity": {
       "label": "Identity Proof",
-      "description": "Government-issued photo identity of the proprietor/director: Aadhaar card, PAN card, Passport, Voter ID or Driving Licence.",
+      "description": "Government-issued photo identity of the proprietor/director: Aadhaar card, PAN card, Passport, Voter ID or Driving License.",
       "extract": [
         "holder_name",
         "id_type",
@@ -22,7 +22,7 @@
       "questions": [
         {
           "id": "govt_id",
-          "q": "Is this a government-issued identity document (Aadhaar, PAN, Passport, Voter ID or Driving Licence)?",
+          "q": "Is this a government-issued identity document (Aadhaar, PAN, Passport, Voter ID or Driving License)?",
           "fail": "This does not look like a government-issued ID."
         },
         {
@@ -188,7 +188,7 @@
     },
     "importer-docs": {
       "label": "Importer Documents",
-      "description": "Importer Exporter Code (IEC) certificate or import details such as bill of entry / import licence.",
+      "description": "Importer Exporter Code (IEC) certificate or import details such as bill of entry / import license.",
       "extract": [
         "iec_number",
         "firm_name",
@@ -197,7 +197,7 @@
       "questions": [
         {
           "id": "iec_or_import",
-          "q": "Is this an IEC certificate, bill of entry, or import licence?",
+          "q": "Is this an IEC certificate, bill of entry, or import license?",
           "fail": "This does not look like an IEC or import document."
         },
         {

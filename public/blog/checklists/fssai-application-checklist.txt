@@ -17,7 +17,7 @@ Date of assessment: ___________________________
 [ ] Save the applicable official document list.
 [ ] Collect the registration photo, photo ID and conditional address proof,
     if the registration route applies.
-[ ] Check required entity and premises documents for the chosen licence route.
+[ ] Check required entity and premises documents for the chosen license route.
 [ ] For manufacturing, resolve product-classification questions.
 [ ] Check activity-dependent layout, equipment, water and FSMS requirements.
 [ ] For importing, assess the applicable importer/IEC evidence.

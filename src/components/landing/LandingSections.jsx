@@ -17,7 +17,7 @@ export function Hero() {
       <div className="relative mx-auto grid max-w-7xl items-center gap-12 px-4 pb-20 pt-12 sm:px-6 lg:grid-cols-[1.05fr,1fr] lg:px-8 lg:pt-20">
         <div>
           <h1 className="inline-flex items-center gap-1.5 rounded-full bg-white px-3.5 py-1.5 text-xs font-bold text-violet-700 shadow-sm ring-1 ring-violet-100">
-            <Sparkles size={14} /> FSSAI registration &amp; food licence online, with experts
+            <Sparkles size={14} /> FSSAI registration &amp; food license online, with experts
           </h1>
           <RotatingHeadline />
           <p className="mt-5 max-w-xl text-lg leading-relaxed text-slate-600">
@@ -39,7 +39,7 @@ export function Hero() {
             </Link>
           </div>
           <ul className="mt-8 grid gap-2.5 text-sm font-medium text-slate-600 sm:grid-cols-2">
-            {['Registration, State & Central licences', 'Label & artwork review', 'Help with notices & rejections', 'Compliance & food safety'].map((t) => (
+            {['Registration, State & Central licenses', 'Label & artwork review', 'Help with notices & rejections', 'Compliance & food safety'].map((t) => (
               <li key={t} className="flex items-center gap-2">
                 <CheckCircle2 size={16} className="shrink-0 text-emerald-500" /> {t}
               </li>
@@ -49,7 +49,7 @@ export function Hero() {
 
         <div className="relative">
           <p className="mb-3 text-center text-sm font-semibold text-slate-500 lg:text-left">
-            👇 Try it now: find your licence in about a minute
+            👇 Try it now: find your license in about a minute
           </p>
           <LandingChat />
         </div>
@@ -113,7 +113,7 @@ export function Pillars() {
 
 const STEPS = [
   { icon: Camera, title: 'Snap two photos', desc: 'Your ID and an electricity bill. We read the details for you.' },
-  { icon: MousePointerClick, title: 'Tap a few answers', desc: 'About a minute to know exactly which licence you need.' },
+  { icon: MousePointerClick, title: 'Tap a few answers', desc: 'About a minute to know exactly which license you need.' },
   { icon: FileCheck2, title: 'AI fills, experts check', desc: 'Forms and documents prepared and reviewed before filing.' },
   { icon: Send, title: 'We file it with you', desc: 'A quick call for the OTP and government fee on the official FoSCoS portal.' },
 ]
@@ -152,7 +152,7 @@ export function Services() {
     <section id="services" className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
       <Heading
         kicker="Our services"
-        title="Beyond the licence: FSSAI experts for whatever comes up"
+        title="Beyond the license: FSSAI experts for whatever comes up"
         subtitle="Licensing, labels, compliance or a problem with the regulator: one team that knows FSSAI inside out."
       />
       <div className="mt-12 grid gap-6 md:grid-cols-2">
@@ -205,7 +205,7 @@ export function Guides() {
       <Heading
         kicker="Free guides"
         title="FSSAI rules, explained in plain language"
-        subtitle="Licences, labels, claims, supplements and imports, checked against the 2026 rules and the official notifications."
+        subtitle="Licenses, labels, claims, supplements and imports, checked against the 2026 rules and the official notifications."
       />
       <div className="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {blogLinks.pillars.map((g) => (
@@ -231,8 +231,8 @@ export const FAQS = [
     a: 'No. We are a private compliance-assistance service, not affiliated with FSSAI. We prepare your application and help you file it on the Government’s official FoSCoS portal (foscos.fssai.gov.in).',
   },
   {
-    q: 'Which licence do I need?',
-    a: 'It depends on what you do, where you do it and your yearly sales. Use the assistant at the top of this page: a few taps and it tells you whether you need Basic Registration, a State Licence or a Central Licence.',
+    q: 'Which license do I need?',
+    a: 'It depends on what you do, where you do it and your yearly sales. Use the assistant at the top of this page: a few taps and it tells you whether you need Basic Registration, a State License or a Central License.',
   },
   {
     q: 'Do I have to use the government portal myself?',
@@ -240,7 +240,7 @@ export const FAQS = [
   },
   {
     q: 'My application was rejected, or I received a notice. Can you help?',
-    a: 'Yes. Our experts handle rejections, officer queries, improvement notices and suspended licences. Create a free account and tell us what happened.',
+    a: 'Yes. Our experts handle rejections, officer queries, improvement notices and suspended licenses. Create a free account and tell us what happened.',
   },
   {
     q: 'Can you check my product label?',

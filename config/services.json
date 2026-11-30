@@ -44,7 +44,7 @@
     "expertise": [
       {
         "title": "FSSAI licensing & FoSCoS",
-        "text": "Registration, State and Central licences, modifications, renewals and the documents the authority asks for."
+        "text": "Registration, State and Central licenses, modifications, renewals and the documents the authority asks for."
       },
       {
         "title": "Labelling & Legal Metrology",
@@ -98,7 +98,7 @@
   "heads": [
     {
       "id": "licensing-approvals",
-      "title": "Licences & approvals",
+      "title": "Licenses & approvals",
       "blurb": "Get licensed, stay licensed, and get new products approved.",
       "sections": [
         "licensing",
@@ -167,12 +167,12 @@
     {
       "id": "licensing",
       "title": "FSSAI registration & licensing",
-      "intro": "Getting, keeping and changing your FSSAI registration or licence: the right category first time, documents checked, and the application prepared with you.",
+      "intro": "Getting, keeping and changing your FSSAI registration or license: the right category first time, documents checked, and the application prepared with you.",
       "needs": [
         "Your business details and address of the premises",
         "Photo ID and address proof of the owner or directors",
         "Proof of possession of the premises (rent agreement, sale deed or utility bill)",
-        "Your current licence or registration number, if you have one"
+        "Your current license or registration number, if you have one"
       ],
       "services": [
         {
@@ -195,53 +195,53 @@
         },
         {
           "id": "state-fssai-licence-new",
-          "name": "State FSSAI Licence – New",
+          "name": "State FSSAI License – New",
           "scope": "KOB assessment, document review, application and filing support",
           "price": {
             "type": "from",
             "amount": 7500
           },
-          "summary": "For businesses that need a State Licence: we confirm the kind of business, check every document and prepare Form B with you.",
+          "summary": "For businesses that need a State License: we confirm the kind of business, check every document and prepare Form B with you.",
           "includes": [
-            "Kind-of-business and licence-category assessment",
+            "Kind-of-business and license-category assessment",
             "Review of all Form B documents, including layout plan and equipment list",
             "Drafts of the letterhead declarations (Form IX, recall plan)",
             "A guided filing session and follow-up on officer queries until approval"
           ],
-          "deliverable": "A filed State Licence application and support through the officer’s review",
+          "deliverable": "A filed State License application and support through the officer’s review",
           "turnaround": "5–7 working days after documents are complete"
         },
         {
           "id": "central-fssai-licence-new",
-          "name": "Central FSSAI Licence – New",
+          "name": "Central FSSAI License – New",
           "scope": "KOB/product assessment, document review, application and filing support",
           "price": {
             "type": "from",
             "amount": 12500
           },
-          "summary": "For importers, exporters, e-commerce, nutraceutical makers, multi-state businesses and other Central-licence cases.",
+          "summary": "For importers, exporters, e-commerce, nutraceutical makers, multi-state businesses and other Central-license cases.",
           "includes": [
             "Kind-of-business and product-category assessment",
             "Review of all Form B and category-specific documents (IEC, product specifications, NOCs)",
-            "Head-office licence planning where you operate in several states",
+            "Head-office license planning where you operate in several states",
             "A guided filing session and follow-up on Central Licensing Authority queries"
           ],
-          "deliverable": "A filed Central Licence application and support through approval",
+          "deliverable": "A filed Central License application and support through approval",
           "turnaround": "7–10 working days after documents are complete"
         },
         {
           "id": "licence-renewal",
-          "name": "Licence Renewal",
+          "name": "License Renewal",
           "scope": "Review and renewal application support",
           "price": {
             "type": "range",
             "amount": 3000,
             "max": 7500
           },
-          "summary": "Renew before expiry (FoSCoS allows up to 180 days before) without a gap in your licence.",
+          "summary": "Renew before expiry (FoSCoS allows up to 180 days before) without a gap in your license.",
           "includes": [
-            "Check of your current licence particulars and expiry",
-            "Review of changes since the last licence",
+            "Check of your current license particulars and expiry",
+            "Review of changes since the last license",
             "Renewal application prepared with you",
             "Reminder for the next renewal"
           ],
@@ -250,18 +250,18 @@
         },
         {
           "id": "licence-modification",
-          "name": "Licence Modification",
-          "scope": "Products, premises, KOB, capacity or other licence particulars",
+          "name": "License Modification",
+          "scope": "Products, premises, KOB, capacity or other license particulars",
           "price": {
             "type": "from",
             "amount": 5000
           },
-          "summary": "Change what your licence covers: products, premises address, kind of business, capacity or other particulars.",
+          "summary": "Change what your license covers: products, premises address, kind of business, capacity or other particulars.",
           "includes": [
             "Assessment of whether the change needs a Form-C modification",
             "List of supporting documents for the change",
             "Modification application prepared with you",
-            "Follow-up until the modified licence is issued"
+            "Follow-up until the modified license is issued"
           ],
           "deliverable": "A filed modification application",
           "turnaround": "3–5 working days"
@@ -269,18 +269,18 @@
         {
           "id": "product-addition",
           "name": "Product Addition",
-          "scope": "Assessment and addition to existing licence",
+          "scope": "Assessment and addition to existing license",
           "price": {
             "type": "from",
             "amount": 3500
           },
-          "summary": "Add new products to your existing licence, with the right food category for each.",
+          "summary": "Add new products to your existing license, with the right food category for each.",
           "includes": [
             "Food category and standard for each new product",
-            "Check that the kind of business on your licence covers them",
+            "Check that the kind of business on your license covers them",
             "Product-addition application prepared with you"
           ],
-          "deliverable": "An updated product list filed on your licence",
+          "deliverable": "An updated product list filed on your license",
           "turnaround": "2–4 working days"
         },
         {
@@ -291,9 +291,9 @@
             "type": "from",
             "amount": 5000
           },
-          "summary": "Proprietorship to partnership or company, new partners or directors, change of name: kept consistent on your licence.",
+          "summary": "Proprietorship to partnership or company, new partners or directors, change of name: kept consistent on your license.",
           "includes": [
-            "Assessment of what changes on the licence and what needs a new one",
+            "Assessment of what changes on the license and what needs a new one",
             "Checklist of constitution documents",
             "Application prepared with you"
           ],
@@ -308,11 +308,11 @@
             "type": "from",
             "amount": 5000
           },
-          "summary": "When your business does several things (making, trading, catering, importing): which kinds of business to declare and which licence covers them.",
+          "summary": "When your business does several things (making, trading, catering, importing): which kinds of business to declare and which license covers them.",
           "includes": [
             "Review of all your activities and premises",
             "Kinds of business mapped to the FoSCoS list",
-            "Licence category and fee for each premises",
+            "License category and fee for each premises",
             "A short written recommendation"
           ],
           "deliverable": "A written licensing structure for your business",
@@ -325,11 +325,11 @@
           "price": {
             "type": "quote"
           },
-          "summary": "Several outlets, units or warehouses, possibly across states: one plan for head-office and premises licences.",
+          "summary": "Several outlets, units or warehouses, possibly across states: one plan for head-office and premises licenses.",
           "includes": [
             "Map of your premises and activities by state",
-            "Head-office Central Licence planning",
-            "Licence category for each premises",
+            "Head-office Central License planning",
+            "License category for each premises",
             "A rollout plan and document checklist per location"
           ],
           "deliverable": "A multi-location licensing plan",
@@ -337,13 +337,13 @@
         },
         {
           "id": "licence-surrender-closure",
-          "name": "Licence Surrender / Closure",
+          "name": "License Surrender / Closure",
           "scope": "Application support and documentation",
           "price": {
             "type": "from",
             "amount": 2500
           },
-          "summary": "Closing a business or premises: surrender the licence properly so no returns or fees keep falling due.",
+          "summary": "Closing a business or premises: surrender the license properly so no returns or fees keep falling due.",
           "includes": [
             "Check of pending returns and obligations",
             "Surrender application prepared with you"
@@ -896,7 +896,7 @@
           "summary": "A check that every mandatory FSSAI declaration is on your pack.",
           "includes": [
             "Name of food, ingredients, nutrition, veg/non-veg logo",
-            "FSSAI logo and licence number",
+            "FSSAI logo and license number",
             "Date marking, lot number, manufacturer details"
           ],
           "deliverable": "An issue list per SKU",
@@ -971,7 +971,7 @@
           "includes": [
             "SOI and allergen declaration",
             "Nutrition table",
-            "Manufacturer, licence and date details"
+            "Manufacturer, license and date details"
           ],
           "deliverable": "An issue list",
           "turnaround": "2–3 working days"
@@ -1269,7 +1269,7 @@
           "includes": [
             "Category determination",
             "Schedule(s) that apply",
-            "Licensing implication (Central Licence)"
+            "Licensing implication (Central License)"
           ],
           "deliverable": "A classification note",
           "turnaround": "3–5 working days"
@@ -1517,7 +1517,7 @@
       "needs": [
         "Product specifications and overseas label",
         "Ingredient list and certificates of analysis",
-        "Your IEC and FSSAI import licence details"
+        "Your IEC and FSSAI import license details"
       ],
       "services": [
         {
@@ -1642,7 +1642,7 @@
     {
       "id": "food-safety",
       "title": "Food safety & operational compliance",
-      "intro": "Staying compliant after the licence: hygiene, food-safety management, traceability and audit readiness.",
+      "intro": "Staying compliant after the license: hygiene, food-safety management, traceability and audit readiness.",
       "needs": [
         "Your current SOPs and records",
         "Premises layout and process flow",
@@ -1659,7 +1659,7 @@
           },
           "summary": "Where your operation stands against FSSAI requirements, and what to fix first.",
           "includes": [
-            "Review against licence conditions and Schedule 4",
+            "Review against license conditions and Schedule 4",
             "Prioritised gap list"
           ],
           "deliverable": "A gap assessment report",
@@ -1718,12 +1718,12 @@
         {
           "id": "recall-traceability-procedure-review",
           "name": "Recall / Traceability Procedure Review",
-          "scope": "Your recall plan and traceability checked, as required for licence holders.",
+          "scope": "Your recall plan and traceability checked, as required for license holders.",
           "price": {
             "type": "from",
             "amount": 10000
           },
-          "summary": "Your recall plan and traceability checked, as required for licence holders.",
+          "summary": "Your recall plan and traceability checked, as required for license holders.",
           "includes": [
             "Recall plan review",
             "Traceability check",
@@ -1742,7 +1742,7 @@
           },
           "summary": "A checklist to qualify your suppliers on regulatory grounds.",
           "includes": [
-            "Supplier licence and document checks",
+            "Supplier license and document checks",
             "Ingredient specification requirements"
           ],
           "deliverable": "A supplier checklist",
@@ -1789,7 +1789,7 @@
       "intro": "When the authority writes to you: notices, failed samples and non-compliance handled calmly and correctly.",
       "needs": [
         "The notice, report or letter you received",
-        "Your licence details",
+        "Your license details",
         "Relevant records, test reports and labels"
       ],
       "services": [
@@ -2137,7 +2137,7 @@
           "summary": "Regulatory support from concept to launch for one product.",
           "includes": [
             "Feasibility, formulation, claims and label",
-            "Licence endorsement for the product",
+            "License endorsement for the product",
             "Launch sign-off"
           ],
           "deliverable": "A launch-ready compliance file per product",
@@ -2152,7 +2152,7 @@
       "needs": [
         "Links or screenshots of listings and pages",
         "Product labels",
-        "Your FSSAI licence details"
+        "Your FSSAI license details"
       ],
       "services": [
         {
@@ -2214,7 +2214,7 @@
           },
           "summary": "What marketplaces (Amazon, Flipkart, quick-commerce apps) need from you as a food seller.",
           "includes": [
-            "Licence and listing requirements",
+            "License and listing requirements",
             "Common rejection reasons"
           ],
           "deliverable": "A compliance checklist",
@@ -2245,7 +2245,7 @@
       "needs": [
         "List of SKUs with formulations",
         "Current labels",
-        "Licence details"
+        "License details"
       ],
       "services": [
         {
@@ -2319,7 +2319,7 @@
       "title": "Monthly regulatory retainers",
       "intro": "A regulatory expert on call every month, for businesses with ongoing questions, launches and reviews.",
       "needs": [
-        "Your products and current licences",
+        "Your products and current licenses",
         "The kind of support you expect each month"
       ],
       "services": [
@@ -2343,14 +2343,14 @@
         {
           "id": "retainer-professional",
           "name": "Retainer – Professional",
-          "scope": "Ongoing product, artwork, licence and regulatory support",
+          "scope": "Ongoing product, artwork, license and regulatory support",
           "price": {
             "type": "monthly",
             "amount": 30000
           },
-          "summary": "For businesses with regular products, artwork and licence work.",
+          "summary": "For businesses with regular products, artwork and license work.",
           "includes": [
-            "Product, artwork and licence support",
+            "Product, artwork and license support",
             "Regulatory updates relevant to you",
             "Calls as needed"
           ],

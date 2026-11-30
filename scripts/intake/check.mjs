@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Checks the portal's intake graph before release (the lab ran the same checks, plus source quotes):
-//   1. the graph validates (conditions, concepts, licence rules, bands, documents)
+//   1. the graph validates (conditions, concepts, license rules, bands, documents)
 //   2. every scenario case in scripts/intake/cases.v<N>.json passes
 //   3. every tap path ends in a sensible verdict and the graph's invariants hold (skip with --quick)
 // Usage: node scripts/intake/check.mjs [--quick] [--graph config/intake/graph.vN.json]   (default: the one in config/intake/intake.json)

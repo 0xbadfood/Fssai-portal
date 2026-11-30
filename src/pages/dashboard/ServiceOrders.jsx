@@ -38,7 +38,7 @@ export function MyServicesPage() {
         <Card className="text-center">
           <UserCheck size={32} className="mx-auto text-violet-500" />
           <p className="mt-3 text-lg font-extrabold text-slate-900">No expert services yet</p>
-          <p className="mt-1 text-slate-500">Licences, labels, formulations, claims, notices and more: 127 services from a food regulatory expert.</p>
+          <p className="mt-1 text-slate-500">Licenses, labels, formulations, claims, notices and more: 127 services from a food regulatory expert.</p>
           <Link to="/services" className="mt-4 inline-flex items-center gap-1 font-bold text-violet-600">See what our expert can do <ArrowRight size={16} /></Link>
         </Card>
       )}

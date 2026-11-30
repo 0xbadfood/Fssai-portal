@@ -13,7 +13,7 @@ The automaton lives in `src/lib/intakeQuestions.js` and is shared by both sides:
 ## Why that won't scale
 
 1. **The rules are code.** Each question's `relevant`, `options` and `apply` is a JavaScript function. So every new kind of business (exporters, 100% export units, nutraceuticals, capacity limits) needs a developer to edit it, and the frontend has to be rebuilt and redeployed.
-2. **Two copies can disagree.** A browser still holding an old bundle can show a question the server no longer asks, or work out a different licence.
+2. **Two copies can disagree.** A browser still holding an old bundle can show a question the server no longer asks, or work out a different license.
 3. **Rule changes break open applications.** An application saved halfway through has no record of which rule version it was answered under. When the rules change, it can land in a state the new rules don't expect.
 4. **The rules are public.** Anyone can read the full decision logic in the bundle. That's minor, but it is a product asset.
 5. **The rules can't be edited as data.** An admin page for rules, or promoting learned answers into rules, needs rules that can be stored and edited. Code can't be.
@@ -29,7 +29,7 @@ The automaton lives in `src/lib/intakeQuestions.js` and is shared by both sides:
 
 ### Phase 2: turn the rules into data
 
-- Move questions, options, conditions and licence rules out of JavaScript functions into a versioned rule file. Conditions become simple expressions, for example `{"all": [{"has": ["activities", "make"]}, {"eq": ["place", "street"]}]}`. A small interpreter evaluates them.
+- Move questions, options, conditions and license rules out of JavaScript functions into a versioned rule file. Conditions become simple expressions, for example `{"all": [{"has": ["activities", "make"]}, {"eq": ["place", "street"]}]}`. A small interpreter evaluates them.
 - Stamp each application with the rule version it was answered under. Existing applications keep their version, and new ones get the latest.
 - Before any new version goes live, `check-intake.mjs` runs over it. That's the safety net for anyone adding business types without a developer.
 - Rules start as a file under `config/`. Moving them into the database with an admin editor can wait until someone other than us edits rules.
@@ -50,11 +50,11 @@ It runs the flow and nothing else: pick the next unanswered question, take an an
 
 ### 2. A graph of food-business knowledge that grows over time
 
-- **Nodes:** kinds of business (restaurant, dairy, exporter, nutraceutical maker), activities (cook, make, sell, import), premises types, thresholds (turnover, milk litres a day, oil tonnes a day), licence types and documents.
+- **Nodes:** kinds of business (restaurant, dairy, exporter, nutraceutical maker), activities (cook, make, sell, import), premises types, thresholds (turnover, milk litres a day, oil tonnes a day), license types and documents.
 - **Edges:**
   - *is a:* a cloud kitchen is a kind of cook-and-serve business.
   - *needs a fact:* a dairy needs its daily milk capacity. The edge carries the question that asks for it.
-  - *forces:* an exporter always needs a Central Licence.
+  - *forces:* an exporter always needs a Central License.
   - *requires document:* an importer needs its IEC.
   - *unlikely with:* a combination the user should be asked to confirm.
 
@@ -66,11 +66,11 @@ Most of this already exists in the code, spread across functions: the activity-t
 
 The graph will always be missing something, so it needs an explicit **unknown** outcome. If the user's description (or the model's reading of it) doesn't reach a known node, the conversation hands over to an expert, says so honestly, and logs the case. Those logs become the list of nodes to add next.
 
-Today the model always forces text into one of the four activity buckets. For an exporter or a supplement maker, that can confidently give the wrong licence. This is the biggest correctness risk right now.
+Today the model always forces text into one of the four activity buckets. For an exporter or a supplement maker, that can confidently give the wrong license. This is the biggest correctness risk right now.
 
 ### Guardrails
 
-- **The verdict is fixed and checkable.** The licence comes from the "forces" edges and the turnover and capacity thresholds, in a fixed order where Central beats State and State beats Registration. The model only maps free text to nodes. It never decides the licence.
+- **The verdict is fixed and checkable.** The license comes from the "forces" edges and the turnover and capacity thresholds, in a fixed order where Central beats State and State beats Registration. The model only maps free text to nodes. It never decides the license.
 - **The "is a" and "forces" edges have no cycles**, so the verdict doesn't depend on the order they're read in.
 - **`check-intake.mjs` walks the graph.** It fails on any path that has no verdict or two conflicting verdicts, and on any question that can't be reached. New nodes are merged only after it passes.
 - **No graph database.** At dozens to low hundreds of nodes, a versioned JSON file under `config/` is enough, and it's easy to review.

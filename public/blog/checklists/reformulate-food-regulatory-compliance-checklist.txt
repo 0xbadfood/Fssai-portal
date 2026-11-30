@@ -5,7 +5,7 @@ Preparation worksheet | reviewed 2 October 2026
 [ ] Compare legally supported formulation options.
 [ ] Map all linked product changes.
 [ ] Set validation and testing criteria.
-[ ] Review approval, licence and artwork impacts.
+[ ] Review approval, license and artwork impacts.
 [ ] Control old stock and new recipe release.
 
 Educational aid. Read the linked official sources and confirm the requirements for your actual business.

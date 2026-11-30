@@ -75,7 +75,7 @@ python3 tools/cache_foscos_user_manual.py
 - [User Manual for Performance Statistics](assets/usermanualforperformancematrix.pdf) - pdf, cached, 477645 bytes
 - [User manual on Faster Processing of Special Category (Women, Transgender) Applications](assets/user-manual-on-faster-processing-of-special-category-applications.pdf) - pdf, cached, 758187 bytes
 - [Railway Application Zone Wise](assets/usermanualforrailwayapplicationzonewise.pdf) - pdf, cached, 545178 bytes
-- [One Licence/Registration One Login for FBO](assets/usermanualofonelicenceregistrationoneloginforfbo.pdf) - pdf, cached, 467549 bytes
+- [One License/Registration One Login for FBO](assets/usermanualofonelicenceregistrationoneloginforfbo.pdf) - pdf, cached, 467549 bytes
 - [User Manual for Tatkal License](assets/tatkallicense.pdf) - pdf, cached, 2074484 bytes
 - [User Manual for Tatkal Registration](assets/tatkalregistration.pdf) - pdf, cached, 1638925 bytes
 - [User Manual for Direct Seller License](assets/usermanualdirectsellerlicense.pdf) - pdf, cached, 3458734 bytes

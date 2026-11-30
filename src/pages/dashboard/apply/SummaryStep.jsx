@@ -46,7 +46,7 @@ export default function SummaryStep({ app, flow, r, go }) {
         <div className="rounded-3xl bg-gradient-to-br from-slate-700 to-violet-700 p-6 text-white shadow-lg sm:p-8">
           <p className="text-5xl">🧑‍⚖️</p>
           <h2 className="mt-3 text-3xl font-extrabold">An expert will place your business</h2>
-          <p className="mt-2 text-lg text-white/90">Your answers don't fit a standard FSSAI category exactly, so our FSSAI expert will confirm which licence you need.</p>
+          <p className="mt-2 text-lg text-white/90">Your answers don't fit a standard FSSAI category exactly, so our FSSAI expert will confirm which license you need.</p>
           <ul className="mt-4 space-y-1 text-base text-white/85">
             {[...e.handover, ...e.reasons].map((x) => (
               <li key={x}>• {x}</li>

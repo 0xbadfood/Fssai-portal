@@ -2,7 +2,7 @@
  "pillars": [
   {
    "slug": "fssai-licence-registration-guide",
-   "title": "FSSAI Licence & Registration in 2026: The Complete Guide",
+   "title": "FSSAI License & Registration in 2026: The Complete Guide",
    "cluster": "Registration & licensing"
   },
   {
@@ -32,7 +32,7 @@
   },
   {
    "slug": "fssai-compliance-after-licence",
-   "title": "FSSAI Compliance After You Get the Licence: Inspections, Notices, Testing and Records",
+   "title": "FSSAI Compliance After You Get the License: Inspections, Notices, Testing and Records",
    "cluster": "Inspections & compliance"
   },
   {
@@ -69,7 +69,7 @@
   "application-clarification-resubmission": [
    {
     "slug": "documents-required-fssai-licence",
-    "title": "Documents Required for FSSAI Registration and Licence: A Practical Checklist"
+    "title": "Documents Required for FSSAI Registration and License: A Practical Checklist"
    },
    {
     "slug": "fssai-application-reverted-rejected",
@@ -99,21 +99,21 @@
    },
    {
     "slug": "fssai-logo-licence-number-label",
-    "title": "FSSAI Logo and Licence Number on the Label: Rules"
+    "title": "FSSAI Logo and License Number on the Label: Rules"
    }
   ],
   "basic-fssai-registration": [
    {
     "slug": "fssai-licence-registration-guide",
-    "title": "FSSAI Licence & Registration in 2026: The Complete Guide"
+    "title": "FSSAI License & Registration in 2026: The Complete Guide"
    },
    {
     "slug": "documents-required-fssai-licence",
-    "title": "Documents Required for FSSAI Registration and Licence: A Practical Checklist"
+    "title": "Documents Required for FSSAI Registration and License: A Practical Checklist"
    },
    {
     "slug": "apply-fssai-licence-foscos",
-    "title": "How to Apply for an FSSAI Licence on FoSCoS: Step by Step"
+    "title": "How to Apply for an FSSAI License on FoSCoS: Step by Step"
    },
    {
     "slug": "fssai-registration-home-bakers",
@@ -129,25 +129,25 @@
   "central-fssai-licence-new": [
    {
     "slug": "fssai-licence-registration-guide",
-    "title": "FSSAI Licence & Registration in 2026: The Complete Guide"
+    "title": "FSSAI License & Registration in 2026: The Complete Guide"
    },
    {
     "slug": "fssai-licence-fees",
-    "title": "FSSAI Licence Fees in 2026: Government Fee vs Professional Fee Explained"
+    "title": "FSSAI License Fees in 2026: Government Fee vs Professional Fee Explained"
    },
    {
     "slug": "fssai-licence-food-importers",
-    "title": "FSSAI Licence for Food Importers: Central Licence, IEC and Process"
+    "title": "FSSAI License for Food Importers: Central License, IEC and Process"
    },
    {
     "slug": "fssai-licence-food-exporters",
-    "title": "FSSAI Licence for Exporters: Do You Need One?"
+    "title": "FSSAI License for Exporters: Do You Need One?"
    }
   ],
   "change-in-constitution-business-details": [
    {
     "slug": "fssai-change-ownership-company-name",
-    "title": "Change of Ownership, Partners or Company Name on an FSSAI Licence"
+    "title": "Change of Ownership, Partners or Company Name on an FSSAI License"
    }
   ],
   "claims-assessment": [
@@ -205,7 +205,7 @@
   "complex-authority-matter": [
    {
     "slug": "fssai-licence-suspension-cancellation",
-    "title": "Suspension or Cancellation of an FSSAI Licence: What to Do"
+    "title": "Suspension or Cancellation of an FSSAI License: What to Do"
    }
   ],
   "complex-nutraceutical-launch": [
@@ -267,7 +267,7 @@
    },
    {
     "slug": "fssai-compliance-after-licence",
-    "title": "FSSAI Compliance After You Get the Licence: Inspections, Notices, Testing and Records"
+    "title": "FSSAI Compliance After You Get the License: Inspections, Notices, Testing and Records"
    },
    {
     "slug": "fostac-food-safety-supervisor",
@@ -403,7 +403,7 @@
   "licence-modification": [
    {
     "slug": "fssai-licence-modification",
-    "title": "How to Modify an FSSAI Licence: Adding Products, Changing Address or Capacity"
+    "title": "How to Modify an FSSAI License: Adding Products, Changing Address or Capacity"
    },
    {
     "slug": "organic-vegan-logo-endorsement",
@@ -413,19 +413,19 @@
   "licence-renewal": [
    {
     "slug": "fssai-licence-renewal",
-    "title": "FSSAI Licence Renewal in 2026: Perpetual Validity, Annual Fees and Legacy Certificates"
+    "title": "FSSAI License Renewal in 2026: Perpetual Validity, Annual Fees and Legacy Certificates"
    }
   ],
   "licence-surrender-closure": [
    {
     "slug": "surrender-close-fssai-licence",
-    "title": "How to Surrender or Close an FSSAI Licence"
+    "title": "How to Surrender or Close an FSSAI License"
    }
   ],
   "marketplace-compliance-review": [
    {
     "slug": "fssai-online-food-sellers",
-    "title": "FSSAI Licence for E-commerce and Online Food Sellers (Amazon, Flipkart, Quick Commerce)"
+    "title": "FSSAI License for E-commerce and Online Food Sellers (Amazon, Flipkart, Quick Commerce)"
    },
    {
     "slug": "sell-food-amazon-flipkart-blinkit-zepto",
@@ -435,7 +435,7 @@
   "multi-location-licensing": [
    {
     "slug": "fssai-head-office-branch-licences",
-    "title": "Multi-State Operations: Head Office Licence and Branch Licences"
+    "title": "Multi-State Operations: Head Office License and Branch Licenses"
    }
   ],
   "multi-sku-artwork-harmonisation": [
@@ -447,7 +447,7 @@
   "multiple-kob-assessment": [
    {
     "slug": "fssai-registration-vs-licence",
-    "title": "FSSAI Registration vs State Licence vs Central Licence: Which One Do You Need?"
+    "title": "FSSAI Registration vs State License vs Central License: Which One Do You Need?"
    },
    {
     "slug": "kind-of-business-fssai",
@@ -455,7 +455,7 @@
    },
    {
     "slug": "multiple-kind-of-business-fssai",
-    "title": "Running Several Kinds of Business Under One Licence"
+    "title": "Running Several Kinds of Business Under One License"
    },
    {
     "slug": "fssai-repackers-relabellers",
@@ -579,19 +579,19 @@
   "state-fssai-licence-new": [
    {
     "slug": "fssai-registration-vs-licence",
-    "title": "FSSAI Registration vs State Licence vs Central Licence: Which One Do You Need?"
+    "title": "FSSAI Registration vs State License vs Central License: Which One Do You Need?"
    },
    {
     "slug": "fssai-licence-fees",
-    "title": "FSSAI Licence Fees in 2026: Government Fee vs Professional Fee Explained"
+    "title": "FSSAI License Fees in 2026: Government Fee vs Professional Fee Explained"
    },
    {
     "slug": "fssai-licence-cloud-kitchen",
-    "title": "FSSAI Licence for Cloud Kitchens (Swiggy & Zomato Requirements)"
+    "title": "FSSAI License for Cloud Kitchens (Swiggy & Zomato Requirements)"
    },
    {
     "slug": "fssai-licence-restaurants-caterers",
-    "title": "FSSAI Licence for Restaurants, Cafés and Caterers"
+    "title": "FSSAI License for Restaurants, Cafés and Caterers"
    }
   ],
   "vitamin-and-mineral-compliance": [

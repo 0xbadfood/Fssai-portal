@@ -145,7 +145,7 @@ class _SignupScreenState extends State<SignupScreen> {
       child: Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
         _title(LucideIcons.userPlus, 'Create your account'),
         const SizedBox(height: 6),
-        Text('Free to start. Find your licence, upload documents and get your forms filled.', style: t(14, c: C.slate500, h: 1.4)),
+        Text('Free to start. Find your license, upload documents and get your forms filled.', style: t(14, c: C.slate500, h: 1.4)),
         const SizedBox(height: 18),
         if (error.isNotEmpty) ...[Notice(error), const SizedBox(height: 14)],
         ...spaced([

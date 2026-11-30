@@ -9,7 +9,7 @@ import '../theme.dart';
 import '../widgets/ui.dart';
 
 const _stepOrder = ['photos', 'intake', 'summary', 'details', 'documents', 'forms', 'ready'];
-const _stepLabel = {'photos': 'Photos', 'intake': 'Your business', 'summary': 'Your licence', 'details': 'Details', 'documents': 'Documents', 'forms': 'Forms', 'ready': 'Submit'};
+const _stepLabel = {'photos': 'Photos', 'intake': 'Your business', 'summary': 'Your license', 'details': 'Details', 'documents': 'Documents', 'forms': 'Forms', 'ready': 'Submit'};
 
 // After our team has the application; later stages are updated by the operations team as the filing moves.
 const _journey = [
@@ -17,12 +17,12 @@ const _journey = [
   ('Filing call', 'Our team calls you for the FoSCoS OTP.'),
   ('Filed on FoSCoS', 'You get the 17-digit FSSAI application number.'),
   ('FSSAI review', 'Scrutiny, and an inspection where applicable.'),
-  ('Licence granted', 'Valid permanently under the 2026 rules; no renewals.'),
+  ('License granted', 'Valid permanently under the 2026 rules; no renewals.'),
 ];
 
 /// Services our experts offer (the web's landing list), each opening its heading in the catalogue.
 const expertAreas = [
-  (LucideIcons.palette, 'Label & Artwork Review', 'labels-claims', ['Mandatory declarations', 'Nutrition & claims check', 'Logo & licence number placement']),
+  (LucideIcons.palette, 'Label & Artwork Review', 'labels-claims', ['Mandatory declarations', 'Nutrition & claims check', 'Logo & license number placement']),
   (LucideIcons.lifeBuoy, 'FSSAI Problem Solving', 'compliance', ['Rejections & queries', 'Notices & inspections', 'Suspension & appeals']),
   (LucideIcons.shieldCheck, 'Compliance & Food Safety', 'compliance', ['Annual returns', 'Hygiene & safety practices', 'Audit readiness']),
 ];
@@ -80,7 +80,7 @@ class _HomeScreenState extends State<HomeScreen> {
                   const SizedBox(height: 18),
                   _HeroButton(label: 'View my application', icon: LucideIcons.fileText, onTap: () => context.go('/apply')),
                 ] else ...[
-                  Text(started ? "Let's finish your licence application" : "Let's find the licence you need", style: t(27, w: w8, c: Colors.white, h: 1.15)),
+                  Text(started ? "Let's finish your license application" : "Let's find the license you need", style: t(27, w: w8, c: Colors.white, h: 1.15)),
                   const SizedBox(height: 16),
                   Row(children: [
                     Expanded(child: Text('Next: ${_stepLabel[app?['step']] ?? 'Photos'}', style: t(14, w: w6, c: Colors.white.withValues(alpha: 0.85)))),
@@ -95,7 +95,7 @@ class _HomeScreenState extends State<HomeScreen> {
             ),
             _Tile(
               emoji: '🏛️',
-              label: 'Your licence',
+              label: 'Your license',
               value: r['intakeDone'] == true ? (licence ?? (result['outcome'] == 'handover' ? 'Expert to confirm' : 'Not needed')) : 'Not worked out yet',
               note: r['intakeDone'] == true && licence != null ? 'Form ${r['kind']} · govt fee ${rupees(result['fee'] ?? 0)}/year' : 'A few taps to find out',
               onTap: () => context.go('/apply'),

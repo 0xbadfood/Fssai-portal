@@ -27,7 +27,7 @@ async function loadApp(userId, applicationId, client = pool) {
   return rows[0]
 }
 
-// The fee is the graph's (FoSCoS 2026 table), per licence and kind of business; it is never taken from the browser.
+// The fee is the graph's (FoSCoS 2026 table), per license and kind of business; it is never taken from the browser.
 function quoteFor(row, docs) {
   const plan = planFor(cleanFacts(row.facts), row.info, docs)
   if (!plan.kind || plan.result?.fee == null) throw httpError(400, 'This application has no fee to pay.')

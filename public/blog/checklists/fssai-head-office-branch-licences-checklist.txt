@@ -1,4 +1,4 @@
-MYFOODLICENSE.COM — Multi-State Operations: Head Office Licence and Branch Licences
+MYFOODLICENSE.COM — Multi-State Operations: Head Office License and Branch Licenses
 Preparation worksheet | reviewed 2 October 2026
 
 [ ] Create an entity and premises map.

@@ -14,7 +14,7 @@ import '../../widgets/logo.dart';
 import '../../widgets/ui.dart';
 import 'auth_screens.dart';
 
-/// Before sign-in: what we do, and the licence check to try right away (the web landing page).
+/// Before sign-in: what we do, and the license check to try right away (the web landing page).
 class WelcomeScreen extends StatefulWidget {
   const WelcomeScreen({super.key});
   @override
@@ -50,7 +50,7 @@ class _WelcomeScreenState extends State<WelcomeScreen> {
               const SizedBox(height: 16),
               Text.rich(
                 TextSpan(children: [
-                  const TextSpan(text: 'Your FSSAI licence,\n'),
+                  const TextSpan(text: 'Your FSSAI license,\n'),
                   WidgetSpan(
                     child: ShaderMask(
                       shaderCallback: (r) => G.brandBar.createShader(r),
@@ -70,7 +70,7 @@ class _WelcomeScreenState extends State<WelcomeScreen> {
               const SizedBox(height: 10),
               BigButton(label: 'Talk to an expert', icon: LucideIcons.userCheck, tone: Tone.white, onPressed: () => context.push('/catalogue')),
               const SizedBox(height: 18),
-              for (final x in ['Registration, State & Central licences', 'Label & artwork review', 'Help with notices & rejections', 'Compliance & food safety'])
+              for (final x in ['Registration, State & Central licenses', 'Label & artwork review', 'Help with notices & rejections', 'Compliance & food safety'])
                 Padding(
                   padding: const EdgeInsets.symmetric(vertical: 3),
                   child: Row(children: [const Icon(LucideIcons.circleCheck, size: 16, color: C.emerald500), const SizedBox(width: 8), Text(x, style: t(14, w: w5, c: C.slate600))]),
@@ -80,7 +80,7 @@ class _WelcomeScreenState extends State<WelcomeScreen> {
           Padding(
             padding: const EdgeInsets.symmetric(horizontal: 16),
             child: Column(children: [
-              Text('👇 Try it now: find your licence in about a minute', style: t(14, w: w6, c: C.slate500)),
+              Text('👇 Try it now: find your license in about a minute', style: t(14, w: w6, c: C.slate500)),
               const SizedBox(height: 10),
               LandingChat(key: chatKey, scroll: scroll),
             ]),
@@ -95,7 +95,7 @@ class _WelcomeScreenState extends State<WelcomeScreen> {
   }
 }
 
-/// Tap-first licence check. The conversation runs on the server (same graph and rules as the signed-in intake); the
+/// Tap-first license check. The conversation runs on the server (same graph and rules as the signed-in intake); the
 /// session id is kept on the phone and handed to the first application after sign-up.
 class LandingChat extends StatefulWidget {
   const LandingChat({super.key, required this.scroll});
@@ -105,7 +105,7 @@ class LandingChat extends StatefulWidget {
 }
 
 class _LandingChatState extends State<LandingChat> {
-  static const greeting = "Namaste! 👋 I'm your FSSAI assistant. Tap a few answers and I'll tell you exactly which licence your food business needs.";
+  static const greeting = "Namaste! 👋 I'm your FSSAI assistant. Tap a few answers and I'll tell you exactly which license your food business needs.";
   Json? view; // { session, question, summary, result, transcript, clarify }
   bool thinking = false;
   String? pending;
@@ -465,7 +465,7 @@ class _HowItWorks extends StatelessWidget {
   const _HowItWorks();
   static const steps = [
     (LucideIcons.camera, 'Snap two photos', 'Your ID and an electricity bill. We read the details for you.'),
-    (LucideIcons.mousePointerClick, 'Tap a few answers', 'About a minute to know exactly which licence you need.'),
+    (LucideIcons.mousePointerClick, 'Tap a few answers', 'About a minute to know exactly which license you need.'),
     (LucideIcons.fileCheck2, 'AI fills, experts check', 'Forms and documents prepared and reviewed before filing.'),
     (LucideIcons.send, 'We file it with you', 'A quick call for the OTP and government fee on the official FoSCoS portal.'),
   ];

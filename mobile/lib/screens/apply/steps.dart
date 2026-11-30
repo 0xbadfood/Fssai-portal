@@ -14,7 +14,7 @@ String _formName(dynamic kind) => kind == 'A' ? 'Form A' : 'Form B';
 String _label(String docTypeId) => store.config?.docLabel(docTypeId) ?? docTypeId;
 
 // ---------------------------------------------------------------------------------------------------------------
-// 1. Photos: every licence needs the photo ID, so it is asked for up front; a bill is optional (the premises address).
+// 1. Photos: every license needs the photo ID, so it is asked for up front; a bill is optional (the premises address).
 
 class PhotosStep extends StatelessWidget {
   // ignore: prefer_const_constructors_in_immutables
@@ -36,7 +36,7 @@ class PhotosStep extends StatelessWidget {
             Text('We read your name from it, so you type less later. Take a clear photo, or upload the PDF if you have one (e-Aadhaar).', style: t(16, c: C.slate600, h: 1.45)),
           ]),
         ),
-        DocumentCard(docTypeId: 'identity', label: 'Your photo ID', tag: 'Aadhaar, PAN, Voter ID, Passport or Driving Licence', doc: store.docs['identity']),
+        DocumentCard(docTypeId: 'identity', label: 'Your photo ID', tag: 'Aadhaar, PAN, Voter ID, Passport or Driving License', doc: store.docs['identity']),
         Column(crossAxisAlignment: CrossAxisAlignment.stretch, children: [
           Text.rich(TextSpan(children: [
             TextSpan(text: 'Optional: ', style: t(15, w: w7, c: C.slate700)),
@@ -107,7 +107,7 @@ class _IntakeStepState extends State<IntakeStep> {
         Bubble(
           child: transcript.isEmpty
               ? Text.rich(TextSpan(children: [
-                  TextSpan(text: "Namaste ${session.firstName}! 👋 I'll work out exactly which FSSAI licence you need. "),
+                  TextSpan(text: "Namaste ${session.firstName}! 👋 I'll work out exactly which FSSAI license you need. "),
                   TextSpan(text: 'Just tap your answers', style: t(16.5, w: w7, c: C.slate800)),
                   const TextSpan(text: ' — it takes about a minute.'),
                 ]))
@@ -163,7 +163,7 @@ class ChatControls extends StatelessWidget {
 }
 
 // ---------------------------------------------------------------------------------------------------------------
-// 3. Summary: the licence (graph rules on the server), what was understood, and the way ahead.
+// 3. Summary: the license (graph rules on the server), what was understood, and the way ahead.
 
 const _verdict = {
   'registration': ([C.emerald500, C.lime500], '🌱', 'The simplest one — for small food businesses.'),
@@ -225,7 +225,7 @@ class SummaryStep extends StatelessWidget {
         const SizedBox(height: 8),
         Text('An expert will place your business', style: t(26, w: w8, c: Colors.white, h: 1.2)),
         const SizedBox(height: 8),
-        Text("Your answers don't fit a standard FSSAI category exactly, so our FSSAI expert will confirm which licence you need.", style: t(16, c: white90, h: 1.4)),
+        Text("Your answers don't fit a standard FSSAI category exactly, so our FSSAI expert will confirm which license you need.", style: t(16, c: white90, h: 1.4)),
         const SizedBox(height: 10),
         Bullets([...handover, ...reasons], style: t(15, c: Colors.white.withValues(alpha: 0.85), h: 1.4)),
         const SizedBox(height: 16),

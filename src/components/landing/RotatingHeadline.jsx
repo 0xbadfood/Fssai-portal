@@ -2,13 +2,13 @@ import React, { useEffect, useState } from 'react'
 
 // Hero headlines, shown one after another. `lead` is plain, `punch` gets the brand gradient.
 const LINES = [
-  { lead: 'Your FSSAI licence is', punch: 'simpler than you think.' },
+  { lead: 'Your FSSAI license is', punch: 'simpler than you think.' },
   { lead: 'Turn FSSAI compliance into', punch: 'a 10-minute task.' },
-  { lead: 'Focus on your recipes;', punch: "we'll handle your FSSAI licence." },
+  { lead: 'Focus on your recipes;', punch: "we'll handle your FSSAI license." },
   { lead: 'FSSAI licensing doesn’t have to be a headache.', punch: 'We make it easy.' },
-  { lead: 'Get your FSSAI licence', punch: 'without the paperwork maze.' },
-  { lead: 'The fast track to your food licence:', punch: 'zero guesswork, zero hassle.' },
-  { lead: 'Legal, compliant, stress-free:', punch: 'your FSSAI licence, sorted.' },
+  { lead: 'Get your FSSAI license', punch: 'without the paperwork maze.' },
+  { lead: 'The fast track to your food license:', punch: 'zero guesswork, zero hassle.' },
+  { lead: 'Legal, compliant, stress-free:', punch: 'your FSSAI license, sorted.' },
   { lead: 'Launch your food brand with full compliance,', punch: 'minus the red tape.' },
   { lead: 'Stop overcomplicating FSSAI.', punch: 'Start your food business faster.' },
 ]

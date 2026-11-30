@@ -2,7 +2,7 @@ import 'dart:convert';
 
 import 'package:shared_preferences/shared_preferences.dart';
 
-// The welcome screen's licence-check conversation lives on the server; only its session id is kept here, and it is
+// The welcome screen's license-check conversation lives on the server; only its session id is kept here, and it is
 // handed to the first application after sign-up (as the web portal does with localStorage).
 const _key = 'mfl.intakeSession';
 

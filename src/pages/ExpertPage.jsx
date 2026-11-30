@@ -140,7 +140,7 @@ function WorkWith() {
   const ways = [
     { to: '/services/30-minute-consultation', title: 'A 30-minute call', text: 'Talk your situation through and leave with clear next steps.' },
     { to: '/services/specific-regulatory-query', title: 'One specific question', text: 'A written answer to one regulatory question about your product or business.' },
-    { to: '/services', title: 'A fixed-fee service', text: 'Licences, label reviews, classification, imports, notices and more.' },
+    { to: '/services', title: 'A fixed-fee service', text: 'Licenses, label reviews, classification, imports, notices and more.' },
   ]
   return (
     <section className="border-t border-slate-100 bg-slate-50/70">

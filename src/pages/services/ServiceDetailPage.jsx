@@ -186,7 +186,7 @@ function BuyCard({ svc, tone, gstRate }) {
             <label className="block">
               <span className="text-sm font-semibold text-slate-600">{quote ? 'What do you need? (required for a quote)' : 'Anything the expert should know? (optional)'}</span>
               <textarea value={brief} onChange={(e) => setBrief(e.target.value)} rows={3} maxLength={2000}
-                placeholder={quote ? 'e.g. 12 outlets in 3 states; we want to plan the licences before opening.' : 'e.g. product name, number of SKUs, deadline.'}
+                placeholder={quote ? 'e.g. 12 outlets in 3 states; we want to plan the licenses before opening.' : 'e.g. product name, number of SKUs, deadline.'}
                 className="mt-1.5 w-full rounded-2xl border-2 border-slate-100 px-4 py-3 text-sm focus:border-violet-400 focus:outline-none" />
             </label>
             {state.error && <p className="rounded-xl bg-red-50 px-3 py-2 text-sm font-semibold text-red-700">{state.error}</p>}

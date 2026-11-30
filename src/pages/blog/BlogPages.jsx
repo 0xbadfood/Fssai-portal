@@ -127,7 +127,7 @@ export function BlogPostPage({ post, related }) {
                   {post.cta.serviceName} <ArrowRight size={16} />
                 </a>
                 <a href="/#home" className="inline-flex items-center justify-center gap-2 rounded-2xl bg-white/15 px-5 py-3 text-sm font-bold text-white ring-1 ring-white/40 hover:bg-white/25">
-                  <Sparkles size={16} /> Which licence do I need?
+                  <Sparkles size={16} /> Which license do I need?
                 </a>
               </div>
             </aside>
@@ -209,7 +209,7 @@ export function BlogIndexPage({ posts, updated }) {
             FSSAI licensing, labelling and compliance, explained
           </h1>
           <p className="mt-4 max-w-2xl text-lg leading-relaxed text-slate-600">
-            {posts.length} practical guides for food businesses in India: which licence you need, what goes on your label, which claims
+            {posts.length} practical guides for food businesses in India: which license you need, what goes on your label, which claims
             you can make, and what to do when the regulator writes to you. Every guide links to the official sources, checked on {longDate(updated)}.
           </p>
           <nav aria-label="Topics" className="mt-8 flex flex-wrap gap-2">

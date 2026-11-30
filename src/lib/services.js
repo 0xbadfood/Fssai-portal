@@ -5,11 +5,11 @@ export const SERVICES = [
   {
     icon: BadgeCheck,
     tone: 'violet',
-    title: 'FSSAI Registration & Licences',
+    title: 'FSSAI Registration & Licenses',
     topic: 'application', // Support-page topic (src/lib/supportTopics.js)
     head: 'licensing-approvals', // heading on /services (config/services.json)
-    desc: 'Basic Registration, State and Central Licences: new applications, renewals and modifications, prepared with AI and checked by an expert.',
-    points: ['Right licence, first time', 'Forms filled for you', 'Filing support on FoSCoS'],
+    desc: 'Basic Registration, State and Central Licenses: new applications, renewals and modifications, prepared with AI and checked by an expert.',
+    points: ['Right license, first time', 'Forms filled for you', 'Filing support on FoSCoS'],
     cta: { label: 'Start free', to: '/signup' },
   },
   {
@@ -19,7 +19,7 @@ export const SERVICES = [
     topic: 'label', // Support-page topic (src/lib/supportTopics.js)
     head: 'labels-claims',
     desc: 'Get your pack label checked against the FSS (Labelling and Display) Regulations before it goes to print, and approved without costly reprints.',
-    points: ['Mandatory declarations', 'Nutrition & claims check', 'Logo & licence number placement'],
+    points: ['Mandatory declarations', 'Nutrition & claims check', 'Logo & license number placement'],
     cta: { label: 'See label & claims services', to: '/services?head=labels-claims' },
   },
   {
@@ -28,7 +28,7 @@ export const SERVICES = [
     title: 'FSSAI Problem Solving',
     topic: 'problem', // Support-page topic (src/lib/supportTopics.js)
     head: 'compliance',
-    desc: 'Stuck with FSSAI? Rejected applications, officer queries, improvement notices or a suspended licence: our experts take it from here.',
+    desc: 'Stuck with FSSAI? Rejected applications, officer queries, improvement notices or a suspended license: our experts take it from here.',
     points: ['Rejections & queries', 'Notices & inspections', 'Suspension & appeals'],
     cta: { label: 'See notice & compliance services', to: '/services?head=compliance' },
   },

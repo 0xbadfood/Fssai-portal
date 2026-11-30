@@ -6,11 +6,11 @@ import { CONTACT_VIA, SUPPORT_TOPICS } from '../../lib/supportTopics.js'
 import { Card, PageHeader } from '../../components/dashboard/ui.jsx'
 
 const FAQS = [
-  { q: 'How do I find out which licence I need?', a: 'Open My Application and tap a few answers about your business. It takes about a minute and tells you whether you need Basic Registration, a State Licence or a Central Licence.' },
+  { q: 'How do I find out which license I need?', a: 'Open My Application and tap a few answers about your business. It takes about a minute and tells you whether you need Basic Registration, a State License or a Central License.' },
   { q: 'Who files my application on the government portal?', a: 'We do, with you. Once your application is ready, our team calls you: FoSCoS sends you an OTP, and the government fee is paid in your name.' },
-  { q: 'How long does approval take?', a: 'Once filed with complete documents, most applications are decided in about 15–30 days. It varies by state and licence type.' },
-  { q: 'Do I need to renew my licence?', a: 'No. Under the 2026 framework, registrations and licences stay valid unless they are suspended, cancelled or surrendered. You only apply for a modification if your business details change.' },
-  { q: 'I have more than one place of business.', a: 'Each place needs its own registration or licence (transporters are licensed once). Send us a request under "Another place of business" and we will set them up.' },
+  { q: 'How long does approval take?', a: 'Once filed with complete documents, most applications are decided in about 15–30 days. It varies by state and license type.' },
+  { q: 'Do I need to renew my license?', a: 'No. Under the 2026 framework, registrations and licenses stay valid unless they are suspended, cancelled or surrendered. You only apply for a modification if your business details change.' },
+  { q: 'I have more than one place of business.', a: 'Each place needs its own registration or license (transporters are licensed once). Send us a request under "Another place of business" and we will set them up.' },
 ]
 
 const STATUS = { open: ['Received', 'bg-amber-50 text-amber-700'], in_progress: ['In progress', 'bg-sky-50 text-sky-700'], closed: ['Resolved', 'bg-emerald-50 text-emerald-700'] }
@@ -51,7 +51,7 @@ export default function SupportPage() {
 
   return (
     <div className="mx-auto max-w-5xl space-y-6">
-      <PageHeader emoji="🛟" title="Talk to an expert" subtitle="Licences, labels, notices or anything else about FSSAI. Tell us what you need and an expert will get back to you." />
+      <PageHeader emoji="🛟" title="Talk to an expert" subtitle="Licenses, labels, notices or anything else about FSSAI. Tell us what you need and an expert will get back to you." />
 
       <div className="grid gap-6 lg:grid-cols-[1.4fr,1fr]">
         <Card>
