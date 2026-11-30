@@ -1,29 +1,23 @@
 {
-  "provider": "openai-compatible",
-  "baseUrl": "http://10.8.0.5:8001/v1",
-  "model": "Qwen3.8-27B-Q4_K_M.gguf",
-  "apiKey": "",
-  "temperature": 0,
-  "maxTokens": 1200,
+  "note": "Document checker and typed intake answers. Since 2026-12-01: OpenAI gpt-6-luna (10.8.0.5 is down). The key is read from the environment (OPENAI_API_KEY; locally OPENAI_TOKEN). gpt-6-luna takes max_completion_tokens (reasoning counts toward it) and only the default temperature. Previous local setup: baseUrl http://10.8.0.5:8001/v1, model Qwen3.8-27B-Q4_K_M.gguf, temperature 0, max_tokens, extraBody chat_template_kwargs.enable_thinking=false.",
+  "provider": "openai",
+  "baseUrl": "https://api.openai.com/v1",
+  "model": "gpt-6-luna",
+  "apiKeyEnv": ["OPENAI_API_KEY", "OPENAI_TOKEN"],
+  "tokenParam": "max_completion_tokens",
+  "temperature": null,
+  "maxTokens": 4000,
   "timeoutMs": 90000,
   "jsonMode": true,
   "maxImageBytes": 6000000,
   "tasks": {
     "verifyDocument": {
-      "maxTokens": 1500,
-      "extraBody": {
-        "chat_template_kwargs": {
-          "enable_thinking": false
-        }
-      }
+      "maxTokens": 6000,
+      "extraBody": { "reasoning_effort": "low" }
     },
     "intake": {
-      "maxTokens": 600,
-      "extraBody": {
-        "chat_template_kwargs": {
-          "enable_thinking": false
-        }
-      }
+      "maxTokens": 2000,
+      "extraBody": { "reasoning_effort": "low" }
     }
   }
 }

@@ -3,7 +3,7 @@
 //   state / turnover: read by code (state names, "80 lakh a year")
 //   1. reviewed records   exact text, or the same words in any order (config/intake/records.v<N>.jsonl)
 //   2. CLM                only when it is confident (config clm.threshold)
-//   3. the model          10.8.0.5 (signed-in users only; results cached in intake_answer_cache)
+//   3. the model          config/llm-provider.json, OpenAI gpt-6-luna (signed-in users only; results cached in intake_answer_cache)
 //   4. clarifying taps    the user picks, with the best guesses first
 // Spark (the silent reviewer) classifies every interpreted answer in the background; its answer is only logged.
 import { createHash } from 'node:crypto'

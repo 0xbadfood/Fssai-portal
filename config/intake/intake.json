@@ -1,5 +1,5 @@
 {
-  "note": "Server-side intake (graph + typed-answer layers). Typed answers: reviewed records -> CLM (when confident) -> the 10.8.0.5 model (signed-in only) -> clarifying taps. The silent reviewer (Spark) only logs.",
+  "note": "Server-side intake (graph + typed-answer layers). Typed answers: reviewed records -> CLM (when confident) -> the model in config/llm-provider.json, OpenAI gpt-6-luna (signed-in only) -> clarifying taps. The silent reviewer (Spark) only logs.",
   "graph": "graph.v3.json",
   "records": "records.v3.jsonl",
   "textSteps": ["activity", "service", "manufacture", "trade", "export", "place", "online"],
