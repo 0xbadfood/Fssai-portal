@@ -2,7 +2,7 @@
 // nothing but the question, its options and the text, and can be cached and reused for anyone:
 //   state / turnover: read by code (state names, "80 lakh a year")
 //   1. reviewed records   exact text, or the same words in any order (config/intake/records.v<N>.jsonl)
-//   2. CLM                only when it is confident (config clm.threshold)
+//   2. CLM                only when it is confident (config clm.threshold); off when clm.enabled is false
 //   3. the model          config/llm-provider.json, OpenAI gpt-6-luna (signed-in users only; results cached in intake_answer_cache)
 //   4. clarifying taps    the user picks, with the best guesses first
 // Claude Haiku (the silent reviewer) classifies every interpreted answer in the background; its answer is only logged.
@@ -194,7 +194,7 @@ export async function interpret(q, facts, rawText, { allowModel = true, ref = {}
   if (rec?.none && escape) return { choice: [escape], layer: 'records', detail: rec.detail }
 
   let clm = null
-  try {
+  if (CONFIG.clm?.enabled !== false) try {
     clm = await clmScores(view, text)
   } catch (e) {
     logEvent({ ...ref, kind: 'error', step: q.id, detail: { where: 'clm', message: e.message } })

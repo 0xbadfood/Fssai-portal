@@ -1,9 +1,9 @@
 {
-  "note": "Server-side intake (graph + typed-answer layers). Typed answers: reviewed records -> CLM (when confident) -> the model in config/llm-provider.json, OpenAI gpt-6-luna (signed-in only) -> clarifying taps. The silent reviewer (Claude Haiku claude-haiku-5-5, key from ANTHROPIC_API_KEY) only logs.",
+  "note": "Server-side intake (graph + typed-answer layers). Typed answers: reviewed records -> CLM (when confident; off since 2026-12-01) -> the model in config/llm-provider.json, OpenAI gpt-6-luna (signed-in only) -> clarifying taps. The silent reviewer (Claude Haiku claude-haiku-5-5, key from ANTHROPIC_API_KEY) only logs.",
   "graph": "graph.v3.json",
   "records": "records.v3.jsonl",
   "textSteps": ["activity", "service", "manufacture", "trade", "export", "place", "online"],
   "parsedSteps": ["state", "turnover"],
-  "clm": { "url": "http://10.8.0.2:8700", "model": "fssai-v-hard", "threshold": 0.8, "timeoutMs": 4000 },
+  "clm": { "enabled": false, "why": "2026-12-01: the CLM runs on the lab 3090, and the lab machines are on another job and must not be disturbed", "url": "http://10.8.0.2:8700", "model": "fssai-v-hard", "threshold": 0.8, "timeoutMs": 4000 },
   "silentReviewer": { "provider": "anthropic", "model": "claude-haiku-5-5", "effort": "low", "maxTokens": 1024, "maxConcurrent": 4, "timeoutMs": 30000 }
 }
