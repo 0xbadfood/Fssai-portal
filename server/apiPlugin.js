@@ -118,8 +118,8 @@ async function handler(req, res, next) {
     if (req.method === 'GET' && url === '/api/app/config') return json(res, 200, appConfig())
     const intake = url.match(/^\/api\/intake\/(preview|resume|answer|undo|restart|rate)$/)
     if (req.method === 'POST' && intake) {
-      // Public landing-page chat. The conversation lives on the server; typed answers use records and CLM only,
-      // never the model, so this endpoint cannot be used to run the LLM.
+      // Public landing-page chat. The conversation lives on the server; typed answers use records, then the model
+      // (config publicModel, capped at publicModelPerDay calls a day), then clarifying taps.
       if (!allowInterpret(ctx.ip)) return json(res, 429, { error: 'Too many requests. Wait a minute and try again.' })
       const body = JSON.parse((await readBody(req)) || '{}')
       const action = intake[1]

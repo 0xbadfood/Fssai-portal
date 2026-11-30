@@ -1,6 +1,6 @@
 // The landing-page chat before sign-up. The conversation lives here (intake_sessions), keyed by a random token the
 // browser keeps; the first application after sign-up claims it, so nothing is asked twice.
-// Typed answers use records and CLM only (allowModel: false), so this public endpoint cannot run the model.
+// Typed answers: records, then the model when config publicModel is on (daily cap publicModelPerDay), then taps.
 import { randomBytes } from 'node:crypto'
 import { ensureSchema, pool } from '../db.js'
 import { GRAPH_VERSION, cleanFacts, graph, intakeView, isCompatible } from './index.js'
@@ -50,7 +50,7 @@ export async function resumeSession(id) {
 /** Answer the current question; the first answer (session null) creates the session. */
 export async function answerSession(id, answer, { ip } = {}) {
   const row = id ? await load(id) : { id: randomBytes(16).toString('hex'), fresh: true, facts: {}, transcript: [] }
-  const { facts, entry } = await applyAnswer(cleanFacts(row.facts), answer, { allowModel: false, ref: { sessionId: row.id }, ack: (qid) => ACKS[qid] || null })
+  const { facts, entry } = await applyAnswer(cleanFacts(row.facts), answer, { allowModel: 'public', ref: { sessionId: row.id }, ack: (qid) => ACKS[qid] || null })
   // A session is stored only once its first answer is accepted.
   if (row.fresh) await createSession(row.id, ip)
   return view(await save(row.id, facts, [...row.transcript, entry]))

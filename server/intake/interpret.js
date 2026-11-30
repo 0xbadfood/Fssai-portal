@@ -168,8 +168,20 @@ function turnoverOption(q, facts, crore) {
  *   { choice: [optionIds], layer, detail }   apply like a tap
  *   { states: [names], layer }               apply like a tap on the state question
  *   { clarify: { guesses }, layer, detail }  not sure: ask the user to tap, best guesses first
- * allowModel: false on the public landing chat (records and CLM only, so it cannot be used to run the model).
+ * allowModel: true (signed in), 'public' (landing chat: the model too when config publicModel is on, within a daily
+ * cap of publicModelPerDay calls, since 2026-12-01 when Haiku started reviewing every answer) or false.
  */
+// Daily cap on model calls from the public landing chat (in memory; resets at midnight UTC or on restart).
+let publicDay = '', publicCalls = 0
+function publicModelAllowed() {
+  if (!CONFIG.publicModel) return false
+  const day = new Date().toISOString().slice(0, 10)
+  if (day !== publicDay) { publicDay = day; publicCalls = 0 }
+  if (publicCalls >= (CONFIG.publicModelPerDay ?? 2000)) return false
+  publicCalls++
+  return true
+}
+
 export async function interpret(q, facts, rawText, { allowModel = true, ref = {} } = {}) {
   const text = redact(rawText)
   if (q.kind === 'states') {
@@ -208,7 +220,7 @@ export async function interpret(q, facts, rawText, { allowModel = true, ref = {}
   const ids = view.options.map((o) => o.id)
   const clmGuesses = clm ? clm.ranked.map(([id]) => id).filter((id) => ids.includes(id)).slice(0, 3) : []
 
-  if (allowModel) {
+  if (allowModel === true || (allowModel === 'public' && publicModelAllowed())) {
     try {
       const m = await fromModel(q, view, text)
       if (m.choice.length && m.confidence !== 'low' && (view.multi || m.choice.length === 1)) {
